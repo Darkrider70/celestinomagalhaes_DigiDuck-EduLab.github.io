@@ -1,0 +1,1413 @@
+{
+"version": "1.0",
+"feed": {
+"entry": [
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Other"
+},
+{
+"term": "Weekly Recap"
+}
+],
+"title": {
+"$t": "Google Workspace Weekly Recap - December 18, 2026"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Gemini Notebook"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+},
+{
+"term": "Workspace Studio"
+}
+],
+"title": {
+"$t": "New Workspace MCP and CLI updates and Workspace Studio approval controls"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Vids"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Choose from 200+ regional voices for voiceovers in Google Vids"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Gemini"
+},
+{
+"term": "Gemini App"
+},
+{
+"term": "Google Workspace"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Introducing Gemini Helium in Google Workspace"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Chat"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Find and organize your AI agents in the new Agents section in Google Chat"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-18T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Sheets"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "More reliable refreshes for complex BigQuery queries in Connected Sheets"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Docs"
+},
+{
+"term": "Google Drive"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Sheets"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Filter data to a single value in one click in Google Sheets"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Admin console"
+},
+{
+"term": "Google Workspace"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+},
+{
+"term": "Security and Compliance"
+}
+],
+"title": {
+"$t": "Stream Google Workspace audit log events directly to Google Cloud Logging"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x1.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-17T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Docs"
+},
+{
+"term": "Google Vids"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-16T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-16T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Admin console"
+},
+{
+"term": "Gemini"
+},
+{
+"term": "Google Workspace"
+},
+{
+"term": "Other"
+}
+],
+"title": {
+"$t": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x2.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-16T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-16T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Chat"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "AI agents in Google Chat now support message streaming and sessions for an improved experience"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-15T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-15T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Workspace"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-15T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-15T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Make and receive 1:1 calls across Google Meet in Gmail"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-15T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-15T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Admin console"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Expanded nested filtering across Google Workspace log events in the Admin console"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x3.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-14T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-14T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+},
+{
+"term": "Workspace Studio"
+}
+],
+"title": {
+"$t": "More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-14T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-14T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-14T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-14T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Calendar"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Easily view your Google Calendar in another time zone"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-11T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-11T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Other"
+},
+{
+"term": "Weekly Recap"
+}
+],
+"title": {
+"$t": "Google Workspace Weekly Recap - December 11, 2026"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x4.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-11T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-16T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Calendar"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "More filter and search options for meeting rooms in Google Calendar"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Drive"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Shared drives in Google Drive now support up to 1 million items"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Drive"
+},
+{
+"term": "Google Sites"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Edit HTML files from Google Drive in Google Sites"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Drive"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Preview HTML files natively in Google Drive"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-10T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Gemini App"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Get more out of the Gemini app with new plugins"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-09T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-09T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Admin console"
+},
+{
+"term": "Gemini Notebook"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x5.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-08T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-08T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet"
+},
+{
+"term": "Google Meet Hardware"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x6.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-08T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-08T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "“Take notes for me” and meeting transcripts in Google Meet expand to 25 languages"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-08T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-08T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Pics"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-07T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-07T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Sheets"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Sheets canvas is now available in 28 additional languages"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-07T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-07T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Classroom"
+},
+{
+"term": "Other"
+}
+],
+"title": {
+"$t": "View Student Information System assignment grades in Google Classroom analytics"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-04T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-04T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Other"
+},
+{
+"term": "Weekly Recap"
+}
+],
+"title": {
+"$t": "Google Workspace Weekly Recap - December 4, 2026"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x7.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-04T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-04T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Forms"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Use file upload questions in Google Forms stored in shared drives"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-04T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-04T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Beta"
+},
+{
+"term": "Google Slides"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+},
+{
+"term": "Security and Compliance"
+}
+],
+"title": {
+"$t": "Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x8.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet Hardware"
+},
+{
+"term": "Other"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Redesigned homepage agenda for Google Meet hardware devices"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x9.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet Hardware"
+},
+{
+"term": "Other"
+}
+],
+"title": {
+"$t": "Pre-launch admin controls to manage room controls on Google Meet hardware devices from Companion mode (turning on by default starting in January 2027)"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/x10.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-03T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Meet"
+},
+{
+"term": "Rapid Release"
+},
+{
+"term": "Scheduled Release"
+}
+],
+"title": {
+"$t": "Catch up on missed meetings with video recaps in Google Meet"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-02T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-02T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Google Sheets"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Create and import scatter charts with straight and smooth lines in Google Sheets"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html"
+}
+]
+},
+{
+"published": {
+"$t": "2026-12-02T09:00:00.000-08:00"
+},
+"updated": {
+"$t": "2026-12-02T09:00:00.000-08:00"
+},
+"category": [
+{
+"term": "Gemini"
+},
+{
+"term": "Google Meet"
+},
+{
+"term": "Rapid Release"
+}
+],
+"title": {
+"$t": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet"
+},
+"summary": {
+"$t": "Resumo de teste para a recolha automática."
+},
+"link": [
+{
+"rel": "replies",
+"href": "x"
+},
+{
+"rel": "alternate",
+"href": "https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html"
+}
+]
+}
+]
+}
+}

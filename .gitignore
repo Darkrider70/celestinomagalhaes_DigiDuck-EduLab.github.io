@@ -1,0 +1,8 @@
+node_modules/
+codigo-fonte/dist/
+codigo-fonte/dist-standalone/
+codigo-fonte/functions/lib/
+.env
+.env.*
+!.env.example
+service-account*.json

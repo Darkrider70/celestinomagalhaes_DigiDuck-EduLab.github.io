@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-standalone/
+functions/lib/
+.env
+.env.*
+!.env.example
+.firebase/
+*.log
+service-account*.json
+.DS_Store

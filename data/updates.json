@@ -1,0 +1,167 @@
+{
+ "generated": "",
+ "sources": [
+  {
+   "id": "workspace-updates",
+   "ok": true,
+   "found": 40
+  }
+ ],
+ "items": [
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+   "title": "Introducing Gemini Helium in Google Workspace",
+   "titlePt": "Gemini Helium chega ao Google Workspace",
+   "date": "2026-12-18",
+   "updated": "2026-12-18",
+   "tool": "gemini",
+   "sourceId": "workspace-updates",
+   "pt": "O novo modelo passa a estar disponível na aplicação Gemini e em algumas funções do Docs, Sheets, Slides e Apps Script.",
+   "en": "The new model becomes available in the Gemini app and in selected features of Docs, Sheets, Slides and Apps Script."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+   "title": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
+   "titlePt": "Ver e editar ficheiros Markdown nas aplicações móveis do Docs e do Drive",
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "tool": "docs",
+   "sourceId": "workspace-updates",
+   "pt": "O trabalho com ficheiros .md, que já existia na Web, chega ao telemóvel e ao tablet.",
+   "en": "Working with .md files, already possible on the web, comes to phones and tablets."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+   "title": "Filter data to a single value in one click in Google Sheets",
+   "titlePt": "Filtrar por um único valor com um clique no Google Sheets",
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "tool": "sheets",
+   "sourceId": "workspace-updates",
+   "pt": "Um novo botão no menu de filtros isola um valor sem desmarcar os restantes.",
+   "en": "A new button in the filter menu isolates one value without clearing the others."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+   "title": "Make and receive 1:1 calls across Google Meet in Gmail",
+   "titlePt": "Chamadas individuais do Google Meet dentro do Gmail",
+   "date": "2026-12-15",
+   "updated": "2026-12-15",
+   "tool": "meet",
+   "sourceId": "workspace-updates",
+   "pt": "Disponível primeiro na aplicação Gmail para iOS; Android e Web seguem-se.",
+   "en": "Available first in the Gmail app for iOS; Android and web will follow."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html",
+   "title": "Shared drives in Google Drive now support up to 1 million items",
+   "titlePt": "Drives partilhadas passam a aceitar um milhão de itens",
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "tool": "drive",
+   "sourceId": "workspace-updates",
+   "pt": "O limite por drive partilhada duplica, de 500 mil para um milhão.",
+   "en": "The limit for each shared drive doubles, from 500,000 to one million."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+   "title": "Edit HTML files from Google Drive in Google Sites",
+   "titlePt": "Abrir ficheiros HTML do Drive no Google Sites",
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "tool": "sites",
+   "sourceId": "workspace-updates",
+   "pt": "Um ficheiro HTML guardado no Drive pode dar origem a um rascunho privado no Sites.",
+   "en": "An HTML file stored in Drive can become a private draft in Sites."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+   "title": "Preview HTML files natively in Google Drive",
+   "titlePt": "Pré-visualizar páginas HTML no Google Drive",
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "tool": "drive",
+   "sourceId": "workspace-updates",
+   "pt": "O Drive mostra a página já composta em vez do código.",
+   "en": "Drive shows the finished page rather than the code."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+   "title": "Get more out of the Gemini app with new plugins",
+   "titlePt": "Novos plugins na aplicação Gemini",
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "tool": "gemini",
+   "sourceId": "workspace-updates",
+   "pt": "Ajudam alunos, professores e outros profissionais a preparar competências e a descobrir aplicações úteis.",
+   "en": "They help students, teachers and other professionals set up skills and discover useful applications."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+   "title": "Sheets canvas is now available in 28 additional languages",
+   "titlePt": "Sheets canvas disponível em mais 28 línguas",
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "tool": "sheets",
+   "sourceId": "workspace-updates",
+   "pt": "Esta função com Gemini transforma dados de uma folha em pequenas aplicações interativas.",
+   "en": "This Gemini feature turns spreadsheet data into small interactive applications."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html",
+   "title": "Use file upload questions in Google Forms stored in shared drives",
+   "titlePt": "Perguntas com envio de ficheiros em formulários de drives partilhadas",
+   "date": "2026-12-04",
+   "updated": "2026-12-04",
+   "tool": "forms",
+   "sourceId": "workspace-updates",
+   "pt": "Deixa de ser necessário guardar o formulário na área pessoal para pedir ficheiros.",
+   "en": "The form no longer has to be kept in a personal drive to request files."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+   "title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+   "titlePt": "Tradução de voz em tempo real melhorada no Google Meet",
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "tool": "meet",
+   "sourceId": "workspace-updates",
+   "pt": "A tradução durante as reuniões passa a usar um modelo mais recente.",
+   "en": "Translation during meetings now uses a newer model."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+   "title": "Catch up on missed meetings with video recaps in Google Meet",
+   "titlePt": "Resumos em vídeo das reuniões no Google Meet",
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "tool": "meet",
+   "sourceId": "workspace-updates",
+   "pt": "Para quem faltou: um vídeo curto criado a partir de reuniões gravadas.",
+   "en": "For anyone who missed it: a short video made from recorded meetings."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html",
+   "title": "Create and import scatter charts with straight and smooth lines in Google Sheets",
+   "titlePt": "Mais tipos de gráfico de dispersão no Google Sheets",
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "tool": "sheets",
+   "sourceId": "workspace-updates",
+   "pt": "Os pontos podem agora ser unidos por linhas retas ou curvas.",
+   "en": "Points can now be joined by straight or smooth lines."
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/12/clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet.html",
+   "title": "Clearer, consolidated in-meeting badges for recording, transcripts, and Take notes for me in Google Meet",
+   "titlePt": "Aviso único quando uma reunião do Meet está a ser captada",
+   "date": "2026-12-02",
+   "updated": "2026-12-02",
+   "tool": "meet",
+   "sourceId": "workspace-updates",
+   "pt": "Um só distintivo reúne gravação, transcrição e notas automáticas.",
+   "en": "A single badge covers recording, transcripts and automatic notes."
+  }
+ ],
+ "news": []
+}

@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function editor() { return request.auth != null && request.auth.token.editor == true; }
+    function sized() { return request.resource.data.keys().hasAll(['status', 'pt', 'en']) && request.resource.data.status in ['draft', 'published', 'rejected', 'archived']; }
+    match /{coll}/{id} {
+      allow read: if coll in ['news', 'events', 'challenges'] && (editor() || resource.data.status == 'published');
+      allow create, update: if coll in ['news', 'events', 'challenges'] && editor() && sized();
+      allow delete: if coll in ['news', 'events', 'challenges'] && editor();
+    }
+    match /meta/config { allow read: if true; allow write: if editor(); }
+    match /meta/sync { allow read: if true; allow write: if false; }
+    // As partilhas entram só pela função /api/share, que valida o texto.
+    match /shares/{id} { allow read, update, delete: if editor(); allow create: if false; }
+    // metrics e limits: só o servidor.
+  }
+}

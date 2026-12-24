@@ -1,0 +1,33 @@
+# Atualiza as novidades todas as segundas-feiras de manhã, sem intervenção. Também pode ser corrida à mão em Actions > Run workflow.
+# Opcional: em Settings > Secrets and variables > Actions, cria o segredo GEMINI_API_KEY para gerar guiões bilingues completos.
+name: Novidades da semana
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '17 7 * * 1' # 07h17 em Lisboa no inverno, 08h17 no verão
+permissions: { contents: write, pages: write }
+concurrency: { group: novidades, cancel-in-progress: false }
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Recolher novidades oficiais
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', GEMINI_MODEL: '${{ vars.GEMINI_MODEL }}', UPDATES_FILE: data/updates.json }
+        run: |
+          npm --prefix codigo-fonte/functions ci
+          npm --prefix codigo-fonte/functions run build
+          node codigo-fonte/scripts/update-news.mjs
+          cp data/updates.json codigo-fonte/public/data/updates.json
+      - name: Guardar e publicar
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "DigiDuck"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/updates.json codigo-fonte/public/data/updates.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Novidades da semana"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "A publicação automática do GitHub trata deste envio."

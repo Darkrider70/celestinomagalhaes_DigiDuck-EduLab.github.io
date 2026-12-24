@@ -1,0 +1,50 @@
+[
+ {
+  "id": "workspace-updates",
+  "name": "Google Workspace Updates",
+  "url": "https://workspaceupdates.googleblog.com/",
+  "feed": "https://workspaceupdates.googleblog.com/feeds/posts/summary?alt=json&max-results=40"
+ },
+ {
+  "id": "keyword-education",
+  "name": "Google Blog: Learning & Education",
+  "url": "https://blog.google/products-and-platforms/products/education/",
+  "feed": "https://blog.google/products-and-platforms/products/education/rss/"
+ },
+ {
+  "id": "keyword-ai",
+  "name": "Google Blog: AI",
+  "url": "https://blog.google/technology/ai/",
+  "feed": "https://blog.google/technology/ai/rss/"
+ },
+ {
+  "id": "developers",
+  "name": "Google Developers Blog",
+  "url": "https://developers.googleblog.com/",
+  "feed": null
+ },
+ {
+  "id": "edu",
+  "name": "Google for Education",
+  "url": "https://edu.google.com/",
+  "feed": null
+ },
+ {
+  "id": "gemini-updates",
+  "name": "Gemini: atualizações",
+  "url": "https://gemini.google.com/updates",
+  "feed": null
+ },
+ {
+  "id": "classroom-help",
+  "name": "Ajuda do Classroom",
+  "url": "https://support.google.com/edu/classroom/",
+  "feed": null
+ },
+ {
+  "id": "notebook-help",
+  "name": "Ajuda do Gemini Notebook",
+  "url": "https://support.google.com/notebooklm/",
+  "feed": null
+ }
+]
