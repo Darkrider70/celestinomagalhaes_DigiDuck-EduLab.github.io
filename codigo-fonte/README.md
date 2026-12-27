@@ -55,3 +55,7 @@ Requer Node.js 22.
 ## Direitos
 
 Iniciativa educativa independente da comunidade GEG Portugal. Não é um produto oficial da Google. Google e as restantes designações são marcas dos respetivos titulares. LEGO é uma marca do Grupo LEGO, que não patrocina, autoriza nem apoia esta iniciativa. Tipos de letra Poppins e Inter: SIL Open Font License. Ícones Lucide: licença ISC.
+
+## Rubrica #Segunda5min
+
+`src/content/episodes.json` guarda os episódios incluídos na aplicação e `data/episodes.json` os que são publicados sem nova compilação. Os 18 materiais são calculados em `src/lib/kit.ts`. Os vídeos da rubrica geram-se com `python3 tools/video/make.py` e ficam em `public/rubrica/`. Os textos da interface estão em `src/i18n/textos.txt`; depois de os mudares, corre `npm run i18n`.

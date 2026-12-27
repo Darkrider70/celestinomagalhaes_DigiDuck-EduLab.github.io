@@ -1,0 +1,635 @@
+[
+ {
+  "id": "t1e01",
+  "season": 1,
+  "number": 1,
+  "date": "2027-01-11",
+  "recordBy": "2027-01-07",
+  "state": "proposto",
+  "tool": "docs",
+  "toolUrl": "https://docs.google.com/document",
+  "category": "avaliacao",
+  "minutes": 5,
+  "videoUrl": "",
+  "verified": "2026-12-27",
+  "levels": [
+   "c2",
+   "c3",
+   "sec",
+   "sup"
+  ],
+  "areas": [
+   "linguas",
+   "transversal"
+  ],
+  "digcomp": [
+   "4.2",
+   "4.3",
+   "3.4"
+  ],
+  "guest": {
+   "name": "",
+   "institution": "",
+   "area": "",
+   "authName": false,
+   "authInstitution": false,
+   "authImage": false
+  },
+  "next": {
+   "name": "",
+   "confirmed": false
+  },
+  "tags": [
+   "#GoogleDocs",
+   "#AvaliaçãoFormativa",
+   "#EscritaColaborativa"
+  ],
+  "sources": [
+   {
+    "name": "Google Docs Editors Help (PT)",
+    "url": "https://support.google.com/docs/answer/190843?hl=pt"
+   },
+   {
+    "name": "Google Docs Editors Help (EN-GB)",
+    "url": "https://support.google.com/docs/answer/190843?hl=en-GB"
+   },
+   {
+    "name": "Google Workspace Learning Center",
+    "url": "https://support.google.com/a/users/answer/9308986"
+   }
+  ],
+  "proposals": [
+   {
+    "tool": "docs",
+    "url": "https://support.google.com/docs/answer/190843?hl=pt",
+    "scores": [
+     5,
+     2,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5
+    ],
+    "pick": true,
+    "pt": [
+     "Histórico de versões no Google Docs",
+     "Função existente. Serve para avaliar o percurso de escrita, está ao alcance de qualquer conta Google e demonstra-se bem em cinco minutos."
+    ],
+    "en": [
+     "Version history in Google Docs",
+     "Existing feature. It helps you assess the writing journey, works with any Google account and is easy to show in five minutes."
+    ]
+   },
+   {
+    "tool": "sheets",
+    "url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+    "scores": [
+     3,
+     5,
+     5,
+     4,
+     3,
+     3,
+     5,
+     3
+    ],
+    "pt": [
+     "Botão para filtrar por um só valor no Google Sheets",
+     "Anúncio de 17 de dezembro de 2026. Útil para ver uma turma ou um aluno de cada vez. Nos domínios Scheduled Release só começa a chegar a 11 de janeiro e pode demorar 15 dias: é melhor para um episódio posterior."
+    ],
+    "en": [
+     "One-click filter for a single value in Google Sheets",
+     "Announced on 17 December 2026. Useful for viewing one class or learner at a time. Scheduled Release domains only start receiving it on 11 January and it may take 15 days: better for a later episode."
+    ]
+   },
+   {
+    "tool": "meet",
+    "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+    "scores": [
+     4,
+     4,
+     3,
+     3,
+     4,
+     5,
+     3,
+     2
+    ],
+    "pt": [
+     "Transcrições do Google Meet em português de Portugal",
+     "Anúncio de 8 de dezembro de 2026. Forte em acessibilidade, mas exige licença paga e consentimento de quem fala."
+    ],
+    "en": [
+     "Google Meet transcripts in European Portuguese",
+     "Announced on 8 December 2026. Strong on accessibility, but it needs a paid licence and the consent of everyone speaking."
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "seg": "opening",
+    "from": 0,
+    "to": 10,
+    "who": "duck",
+    "pt": {
+     "say": "Cinco minutos a falar de... *histórico de versões*!",
+     "image": "DigiDuck Presenter no estúdio, com o logótipo do GEG Portugal",
+     "shot": "Plano geral, animação",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Genérico da rubrica, número do episódio e cronómetro a arrancar em 5:00",
+     "duck": "Entra em cena, ajusta os auscultadores e carrega no cronómetro",
+     "text": "5 minutos a falar de... | #Segunda5min | Episódio {N}",
+     "trans": "Peças de construção que se encaixam",
+     "sfx": "Encaixe de peças e acorde de abertura"
+    },
+    "en": {
+     "say": "Five minutes talking about... *version history*!",
+     "image": "DigiDuck Presenter in the studio, with the GEG Portugal logo",
+     "shot": "Wide shot, animation",
+     "screen": "No screen recording",
+     "gfx": "Series title, episode number and timer starting at 5:00",
+     "duck": "Comes in, adjusts its headphones and starts the timer",
+     "text": "5 Minutes Talking About... | #Segunda5min | Episode {N}",
+     "trans": "Building bricks clicking together",
+     "sfx": "Bricks clicking and opening chord"
+    }
+   },
+   {
+    "seg": "guest",
+    "from": 10,
+    "to": 30,
+    "who": "teacher",
+    "pt": {
+     "say": "Olá! Sou {NOME}{INSTITUICAO}, e trabalho em {AREA}. [pausa 1s] Hoje trago-vos uma função que já têm no Google Docs e que mostra o que um trabalho entregue costuma esconder: *o caminho até lá chegar*.",
+     "image": "Professor no seu espaço de trabalho",
+     "shot": "Plano médio, ao nível dos olhos",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Oráculo com nome, instituição autorizada e área",
+     "duck": "Pequeno, no canto, acena e aponta para o professor",
+     "text": "{NOME} | {AREA}",
+     "trans": "Corte simples",
+     "sfx": "Clique suave de peça quando entra o oráculo"
+    },
+    "en": {
+     "say": "Hello! I'm {NOME}{INSTITUICAO}, and I work in {AREA}. [pausa 1s] Today I'm bringing you a feature you already have in Google Docs, one that shows what a finished piece of work usually hides: *the journey that led there*.",
+     "image": "Teacher in their workspace",
+     "shot": "Medium shot at eye level",
+     "screen": "No screen recording",
+     "gfx": "Lower third with name, authorised institution and area",
+     "duck": "Small, in the corner, waves and points to the teacher",
+     "text": "{NOME} | {AREA}",
+     "trans": "Simple cut",
+     "sfx": "Soft brick click as the lower third appears"
+    }
+   },
+   {
+    "seg": "challenge",
+    "from": 30,
+    "to": 60,
+    "who": "teacher",
+    "pt": {
+     "say": "Um aluno entrega um texto impecável. [pausa 1s] Quando começou? Onde hesitou? O que fez com o vosso feedback? A versão final não responde a nada disto. [pausa 1s] E num trabalho de grupo, quem escreveu o quê? [pergunta] Fica a pergunta incómoda: estamos a avaliar a aprendizagem, ou *só a última versão*? [pausa 2s]",
+     "image": "Professor, com um trabalho impresso na mão",
+     "shot": "Grande plano, aproximação lenta",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "A pergunta final surge palavra a palavra",
+     "duck": "Fica pensativo, com uma peça por encaixar",
+     "text": "Avaliamos a aprendizagem ou só a última versão?",
+     "trans": "Aproximação e corte",
+     "sfx": "Silêncio breve antes da pergunta"
+    },
+    "en": {
+     "say": "A learner hands in a flawless text. [pausa 1s] When did they start? Where did they hesitate? What did they do with your feedback? The final version answers none of that. [pausa 1s] And in group work, who wrote what? [pergunta] So here is the uncomfortable question: are we assessing learning, or *only the last version*? [pausa 2s]",
+     "image": "Teacher holding a printed assignment",
+     "shot": "Close-up, slow push in",
+     "screen": "No screen recording",
+     "gfx": "The final question appears word by word",
+     "duck": "Looks thoughtful, holding one unplaced brick",
+     "text": "Are we assessing learning or only the last version?",
+     "trans": "Push in and cut",
+     "sfx": "Short silence before the question"
+    }
+   },
+   {
+    "seg": "demo",
+    "from": 60,
+    "to": 75,
+    "who": "teacher",
+    "pt": {
+     "say": "[transição] Vamos ver. Abro no computador um documento em que tenho permissão para *editar*. Sem essa permissão, o histórico não aparece. [demo 3s: abre o documento de demonstração]",
+     "image": "Documento de demonstração, com texto e nomes fictícios",
+     "shot": "Imagem na imagem: professor no canto inferior direito",
+     "screen": "Google Docs em ecrã inteiro, com ampliação a 125%",
+     "gfx": "Passo 1 de 5, com destaque no botão Partilhar",
+     "duck": "Aponta para a palavra editar",
+     "text": "1. Abrir com permissão de edição",
+     "trans": "Deslize lateral para o ecrã",
+     "sfx": "Clique de peça"
+    },
+    "en": {
+     "say": "[transição] Let's look. On a computer, I open a document that I have permission to *edit*. Without that permission, the history doesn't appear. [demo 3s: open the demonstration document]",
+     "image": "Demonstration document with invented text and names",
+     "shot": "Picture-in-picture: teacher in the bottom right corner",
+     "screen": "Google Docs full screen, zoomed to 125%",
+     "gfx": "Step 1 of 5, with the Share button highlighted",
+     "duck": "Points to the word edit",
+     "text": "1. Open with edit permission",
+     "trans": "Side wipe to the screen",
+     "sfx": "Brick click"
+    }
+   },
+   {
+    "seg": "demo",
+    "from": 75,
+    "to": 100,
+    "who": "teacher",
+    "pt": {
+     "say": "No menu *Ficheiro*, escolho Histórico de versões e depois Ver histórico de versões. [demo 6s: Ficheiro > Histórico de versões > Ver histórico de versões] Ou clico no ícone Última edição, em cima, à direita. [demo 3s: mostra o ícone Última edição] À direita abre-se um painel, com as versões por data.",
+     "image": "Menu Ficheiro aberto e, depois, o painel do histórico",
+     "shot": "Gravação de ecrã com professor em miniatura",
+     "screen": "Percurso do menu, com o cursor ampliado",
+     "gfx": "Passo 2 de 5 e contorno amarelo em cada opção do menu",
+     "duck": "Segue o cursor com o olhar",
+     "text": "2. Ficheiro > Histórico de versões > Ver histórico de versões",
+     "trans": "Ampliação suave do menu",
+     "sfx": "Clique em cada seleção"
+    },
+    "en": {
+     "say": "In the *File* menu, I choose Version history, then See version history. [demo 6s: File > Version history > See version history] Or I click the Last edit icon at the top right. [demo 3s: show the Last edit icon] A panel opens on the right, with the versions listed by date.",
+     "image": "File menu open, then the history panel",
+     "shot": "Screen recording with teacher thumbnail",
+     "screen": "Menu path with an enlarged cursor",
+     "gfx": "Step 2 of 5 and a yellow outline around each menu option",
+     "duck": "Follows the cursor with its eyes",
+     "text": "2. File > Version history > See version history",
+     "trans": "Gentle zoom into the menu",
+     "sfx": "Click on each selection"
+    }
+   },
+   {
+    "seg": "demo",
+    "from": 100,
+    "to": 135,
+    "who": "teacher",
+    "pt": {
+     "say": "Escolho uma versão. [demo 4s: seleciona uma versão intermédia] As alterações aparecem *a cores*, e a cada pessoa corresponde uma cor. Se houver uma seta ao lado da data, abro o grupo e vejo as versões mais detalhadas. [demo 5s: expande um grupo de versões] Reparem: aqui nasceu a ideia principal, e aqui, depois do comentário, *mudou o argumento*. [demo 4s: compara duas versões]",
+     "image": "Texto com alterações a cores e lista de versões",
+     "shot": "Ecrã inteiro, com ampliação do texto alterado",
+     "screen": "Seleção de duas versões e expansão de um grupo",
+     "gfx": "Passo 3 de 5, com legenda das cores por autor fictício",
+     "duck": "Aproxima uma lupa do parágrafo alterado",
+     "text": "3. Escolher uma versão e ler as cores",
+     "trans": "Fusão entre as duas versões",
+     "sfx": "Nota suave quando surge a alteração"
+    },
+    "en": {
+     "say": "I choose a version. [demo 4s: select a version from the middle] The changes appear *in colour*, with one colour for each person. If there's an arrow next to the date, I expand the group to see more detailed versions. [demo 5s: expand a group of versions] Look: this is where the main idea was born, and here, after the comment, *the argument changed*. [demo 4s: compare two versions]",
+     "image": "Text with changes in colour and the list of versions",
+     "shot": "Full screen, zoomed in on the changed text",
+     "screen": "Two versions selected and one group expanded",
+     "gfx": "Step 3 of 5, with a colour key for invented authors",
+     "duck": "Holds a magnifying glass over the changed paragraph",
+     "text": "3. Choose a version and read the colours",
+     "trans": "Cross-fade between the two versions",
+     "sfx": "Soft note as the change appears"
+    }
+   },
+   {
+    "seg": "demo",
+    "from": 135,
+    "to": 175,
+    "who": "teacher",
+    "pt": {
+     "say": "Agora, o passo que muda tudo: *dar nome às versões*. Ao lado da versão, clico em Mais, os três pontos, e escolho Atribua um nome a esta versão. [demo 8s: atribui o nome 1. Primeiro rascunho] Primeiro rascunho. Depois do feedback. Versão final. [pausa 1s] Três nomes, e o histórico passa a ser *legível*. Há outra vantagem: o Google pode juntar versões antigas, mas não junta as que têm nome. [demo 4s: mostra as três versões com nome]",
+     "image": "Menu Mais e lista com três versões com nome",
+     "shot": "Gravação de ecrã com professor em miniatura",
+     "screen": "Atribuição do nome a três versões",
+     "gfx": "Passo 4 de 5 e três etiquetas com os nomes",
+     "duck": "Encaixa três peças, uma por cada nome",
+     "text": "4. Dar nome: rascunho, feedback, final",
+     "trans": "Etiquetas que se encaixam",
+     "sfx": "Três encaixes, um por etiqueta"
+    },
+    "en": {
+     "say": "Now the step that changes everything: *naming the versions*. Next to the version, I click More, the three dots, and choose Name this version. [demo 8s: type the name 1. First draft] First draft. After feedback. Final version. [pausa 1s] Three names, and the history becomes *readable*. There's another advantage: Google may merge older versions, but it doesn't merge named ones. [demo 4s: show the three named versions]",
+     "image": "More menu and a list with three named versions",
+     "shot": "Screen recording with teacher thumbnail",
+     "screen": "Naming three versions",
+     "gfx": "Step 4 of 5 and three tags with the names",
+     "duck": "Clicks three bricks into place, one per name",
+     "text": "4. Name them: draft, feedback, final",
+     "trans": "Tags clicking into place",
+     "sfx": "Three clicks, one per tag"
+    }
+   },
+   {
+    "seg": "demo",
+    "from": 175,
+    "to": 210,
+    "who": "teacher",
+    "pt": {
+     "say": "Se quiser recuperar algo antigo, não preciso de restaurar tudo: no mesmo menu, posso *fazer uma cópia* dessa versão. [demo 5s: Mais > Fazer uma cópia] Para sair, clico na seta Voltar. [demo 3s: volta ao documento atual] O resultado? Vejo um percurso, e não apenas um produto. E o aluno *também o vê*, o que é ainda mais importante. [pausa 1s]",
+     "image": "Menu Mais, regresso ao documento e, por fim, o professor",
+     "shot": "Ecrã e regresso a plano médio",
+     "screen": "Fazer uma cópia e voltar ao documento atual",
+     "gfx": "Passo 5 de 5 e resultado esperado",
+     "duck": "Levanta a placa do resultado",
+     "text": "5. Copiar, se for preciso, e voltar",
+     "trans": "Regresso ao professor em deslize",
+     "sfx": "Acorde curto de conclusão"
+    },
+    "en": {
+     "say": "If I want something older back, I don't need to restore everything: in the same menu, I can *make a copy* of that version. [demo 5s: More > Make a copy] To leave, I click the Back arrow. [demo 3s: return to the current document] The result? I can see a journey, not just a product. And the learner *can see it too*, which matters even more. [pausa 1s]",
+     "image": "More menu, back to the document and finally the teacher",
+     "shot": "Screen, then back to a medium shot",
+     "screen": "Make a copy and return to the current document",
+     "gfx": "Step 5 of 5 and expected result",
+     "duck": "Holds up the result sign",
+     "text": "5. Copy if needed, then go back",
+     "trans": "Wipe back to the teacher",
+     "sfx": "Short closing chord"
+    }
+   },
+   {
+    "seg": "application",
+    "from": 210,
+    "to": 235,
+    "who": "teacher",
+    "pt": {
+     "say": "Numa aula de Português do 3.º ciclo, a turma escreve um texto de opinião e dá nome a três versões. No fim, cada aluno escolhe *uma alteração* e explica, em três frases, o que mudou e porquê. O objetivo é rever um texto com intenção, e não só corrigir erros.",
+     "image": "Professor e, em sobreposição, o exemplo de atividade",
+     "shot": "Plano médio com grafismo à esquerda",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Objetivo, público e atividade, em três peças",
+     "duck": "Encaixa as três peças do grafismo",
+     "text": "Uma alteração. Três frases. O quê e porquê.",
+     "trans": "Entrada do grafismo por encaixe",
+     "sfx": "Encaixes suaves"
+    },
+    "en": {
+     "say": "In a lower secondary language class, learners write an opinion piece and name three versions. At the end, each learner picks *one change* and explains, in three sentences, what changed and why. The aim is to revise a text with purpose, not just correct mistakes.",
+     "image": "Teacher with the activity example overlaid",
+     "shot": "Medium shot with graphics on the left",
+     "screen": "No screen recording",
+     "gfx": "Aim, learners and activity as three bricks",
+     "duck": "Clicks the three graphic bricks together",
+     "text": "One change. Three sentences. What and why.",
+     "trans": "Graphics click into place",
+     "sfx": "Soft clicks"
+    }
+   },
+   {
+    "seg": "application",
+    "from": 235,
+    "to": 255,
+    "who": "teacher",
+    "pt": {
+     "say": "Essa explicação é a vossa *evidência*: avaliem a justificação, não o número de edições. [pausa 1s] E um cuidado: um bloco colado não prova cópia. O aluno pode ter escrito noutro sítio. O histórico *abre a conversa*, não a fecha.",
+     "image": "Professor em conversa direta com a câmara",
+     "shot": "Grande plano",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Aviso ético em destaque",
+     "duck": "Mostra um escudo de proteção",
+     "text": "O histórico abre a conversa, não a fecha.",
+     "trans": "Corte simples",
+     "sfx": "Sem efeito, para dar peso à frase"
+    },
+    "en": {
+     "say": "That explanation is your *evidence*: assess the reasoning, not the number of edits. [pausa 1s] And a word of caution: a pasted block doesn't prove copying. The learner may have written it elsewhere. The history *opens the conversation*; it doesn't close it.",
+     "image": "Teacher speaking straight to camera",
+     "shot": "Close-up",
+     "screen": "No screen recording",
+     "gfx": "Ethical note highlighted",
+     "duck": "Holds up a protective shield",
+     "text": "The history opens the conversation; it does not close it.",
+     "trans": "Simple cut",
+     "sfx": "No effect, to give the line weight"
+    }
+   },
+   {
+    "seg": "duckChallenge",
+    "from": 255,
+    "to": 275,
+    "who": "teacher",
+    "pt": {
+     "say": "O desafio DigiDuck desta semana: abram um documento *vosso*, deem nome a três versões e descubram a alteração que mais o melhorou. Depois contem-nos o que encontraram, com a etiqueta Segunda cinco min. [pausa 1s]",
+     "image": "Cartão do desafio semanal",
+     "shot": "Animação com professor em voz",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Cartão do desafio com três passos",
+     "duck": "É ele que apresenta o cartão, ao centro",
+     "text": "Três versões com nome. Uma descoberta. #Segunda5min",
+     "trans": "Cartão que roda",
+     "sfx": "Tema da rubrica, baixinho"
+    },
+    "en": {
+     "say": "This week's DigiDuck challenge: open one of *your own* documents, name three versions and find the change that improved it most. Then tell us what you discovered, using the hashtag Segunda cinco min. [pausa 1s]",
+     "image": "Weekly challenge card",
+     "shot": "Animation with teacher voice-over",
+     "screen": "No screen recording",
+     "gfx": "Challenge card with three steps",
+     "duck": "Presents the card, centre stage",
+     "text": "Three named versions. One discovery. #Segunda5min",
+     "trans": "Card flip",
+     "sfx": "Series theme, quietly"
+    }
+   },
+   {
+    "seg": "relay",
+    "from": 275,
+    "to": 290,
+    "who": "teacher",
+    "pt": {
+     "say": "{RELAY}",
+     "image": "Professor passa uma peça para fora do enquadramento",
+     "shot": "Plano médio",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Cartão DigiDuck Relay",
+     "duck": "Recebe a peça e fica à espera do próximo colega",
+     "text": "DigiDuck Relay: passa o testemunho",
+     "trans": "A peça atravessa o ecrã",
+     "sfx": "Passagem rápida e encaixe"
+    },
+    "en": {
+     "say": "{RELAY}",
+     "image": "Teacher passes a brick out of frame",
+     "shot": "Medium shot",
+     "screen": "No screen recording",
+     "gfx": "DigiDuck Relay card",
+     "duck": "Takes the brick and waits for the next colleague",
+     "text": "DigiDuck Relay: pass it on",
+     "trans": "The brick crosses the screen",
+     "sfx": "Quick whoosh and click"
+    }
+   },
+   {
+    "seg": "closing",
+    "from": 290,
+    "to": 300,
+    "who": "duck",
+    "pt": {
+     "say": "Grandes ideias começam com pequenas peças. Até segunda-feira!",
+     "image": "DigiDuck, assinatura da rubrica e código QR do guião, quando existir ligação",
+     "shot": "Plano geral, animação",
+     "screen": "Sem gravação de ecrã",
+     "gfx": "Créditos, hashtag, logótipo do GEG Portugal e cronómetro em 0:00",
+     "duck": "Tira os auscultadores e acena",
+     "text": "Grandes ideias começam com pequenas peças. | #Segunda5min | Guião no DigiDuck EduLab",
+     "trans": "Peças que fecham o ecrã",
+     "sfx": "Acorde final e último encaixe"
+    },
+    "en": {
+     "say": "Great ideas start with small bricks. See you on Monday!",
+     "image": "DigiDuck, series signature and QR code for the guide once a link exists",
+     "shot": "Wide shot, animation",
+     "screen": "No screen recording",
+     "gfx": "Credits, hashtag, GEG Portugal logo and timer at 0:00",
+     "duck": "Takes off its headphones and waves",
+     "text": "Great ideas start with small bricks. | #Segunda5min | Guide on DigiDuck EduLab",
+     "trans": "Bricks closing the screen",
+     "sfx": "Final chord and last click"
+    }
+   }
+  ],
+  "pt": {
+   "title": "O que a versão final esconde: histórico de versões no Google Docs",
+   "topic": "histórico de versões",
+   "short": "Avaliar o percurso, e não só o texto final",
+   "hook": "Um aluno entrega um texto impecável. Como é que lá chegou?",
+   "description": "Em cinco minutos, vê como o histórico de versões do Google Docs mostra o percurso de escrita e aprende a dar nome às versões para apoiar a avaliação formativa.",
+   "why": "Não há, nos últimos sete dias, anúncios oficiais com utilidade pedagógica clara. Entre os dos últimos 30 dias, vários dos mais úteis dependem de licença paga ou ainda não chegaram a todas as escolas. O histórico de versões está ao alcance de qualquer conta Google, tem ajuda oficial em português e responde a uma pergunta que todos os professores fazem.",
+   "question": "Se só pudesses ver uma versão intermédia do trabalho de um aluno, em que momento a escolhias?",
+   "thumbs": [
+    "O que o texto final esconde",
+    "Vê como o aluno lá chegou",
+    "3 versões, 1 descoberta"
+   ],
+   "facts": {
+    "launch": "Função já existente. A ajuda oficial não indica uma data de lançamento.",
+    "geo": "A ajuda oficial não indica restrições geográficas.",
+    "licence": "Qualquer conta Google. Só a opção Mostrar editores, que não é usada neste episódio, exige certos planos do Google Workspace, como o Education Plus.",
+    "limits": "Até 40 versões com nome por documento e 15 por folha de cálculo. As versões sem nome podem ser juntas. Em contas pessoais, o proprietário do ficheiro pode eliminar o histórico.",
+    "tech": "Computador com navegador e ligação à Internet. É preciso permissão de edição no ficheiro.",
+    "age": "A página de ajuda não indica um limite próprio. Aplicam-se as regras da conta Google e, na escola, as da instituição.",
+    "lang": "Interface e ajuda oficial disponíveis em português de Portugal."
+   },
+   "objectives": [
+    "Consultar o histórico de versões de um documento e interpretar as alterações.",
+    "Dar nome a versões que marcam etapas do trabalho.",
+    "Usar o percurso de escrita como evidência para feedback e autorregulação."
+   ],
+   "audience": "Docentes do 2.º ciclo ao ensino superior e formadores. A atividade de exemplo é para o 3.º ciclo.",
+   "resources": [
+    "Computador com navegador e ligação à Internet",
+    "Documento Google Docs com várias sessões de escrita",
+    "Três nomes de versão combinados com a turma",
+    "Folha ou comentário para a justificação de três frases"
+   ],
+   "steps": [
+    "Abre no computador um documento em que tenhas permissão de edição.",
+    "Escolhe Ficheiro > Histórico de versões > Ver histórico de versões, ou clica no ícone Última edição, em cima, à direita.",
+    "Seleciona uma versão para ver as alterações a cores. Expande os grupos para encontrares versões mais detalhadas.",
+    "Ao lado da versão, abre Mais (três pontos) e seleciona Atribua um nome a esta versão.",
+    "Se precisares de recuperar uma versão, usa Mais > Fazer uma cópia. Clica em Voltar para regressar ao documento atual."
+   ],
+   "result": "Um documento com três versões identificadas, que professor e aluno conseguem ler como um percurso.",
+   "example": "Português, 3.º ciclo, texto de opinião. A turma dá nome a três versões: primeiro rascunho, depois do feedback e versão final. No fim, cada aluno escolhe uma alteração e explica, em três frases, o que mudou e porquê.",
+   "value": "O aluno vê a revisão como parte da escrita, e o professor passa a ter evidência do efeito do feedback.",
+   "prompt": "Atua como professor de Português do 3.º ciclo. Cria uma ficha de autorreflexão de uma página para alunos que escreveram um texto de opinião e deram nome a três versões: primeiro rascunho, depois do feedback e versão final. Inclui: 1) uma instrução curta para escolher uma alteração; 2) três perguntas sobre o que mudou, porquê e com que efeito no leitor; 3) uma lista de verbos que ajudem a justificar; 4) um critério de avaliação com três níveis, centrado na justificação e não na quantidade de alterações. Escreve em português de Portugal, com frases curtas. Não peças dados pessoais.",
+   "differentiation": [
+    "Oferece inícios de frase a quem precisa de apoio: «Mudei... porque...».",
+    "Permite escolher entre a justificação escrita, oral ou gravada.",
+    "Propõe aos mais avançados a comparação de duas alterações com efeitos opostos."
+   ],
+   "inclusion": [
+    "As alterações aparecem a cores: indica também o autor e a data, para quem não distingue as cores.",
+    "Mostra o ecrã ampliado e lê em voz alta o que mudou.",
+    "Publica o episódio com legendas revistas e transcrição."
+   ],
+   "assessment": [
+    "Observa se o aluno identifica uma alteração relevante, e não apenas uma correção ortográfica.",
+    "Avalia a clareza da justificação: o quê, porquê e com que efeito.",
+    "Usa a versão «depois do feedback» para perceber se o comentário foi compreendido."
+   ],
+   "ethics": [
+    "Explica aos alunos, antes de começarem, que vais consultar o histórico e para quê.",
+    "Um bloco de texto colado não prova cópia: pergunta antes de concluir.",
+    "Não uses o histórico para vigiar horários de trabalho em casa.",
+    "Na gravação, usa um documento de demonstração, sem nomes nem trabalhos reais de alunos."
+   ],
+   "challenge": "Abre um documento teu, dá nome a três versões e descobre a alteração que mais o melhorou. Partilha o que encontraste com #Segunda5min.",
+   "reflection": "O que mudaria no teu feedback se o aluno soubesse que vais olhar para o percurso, e não só para o resultado?"
+  },
+  "en": {
+   "title": "What the final version hides: version history in Google Docs",
+   "topic": "version history",
+   "short": "Assessing the journey, not just the final text",
+   "hook": "A learner hands in a flawless text. How did they get there?",
+   "description": "In five minutes, see how version history in Google Docs reveals the writing journey, and learn to name versions to support formative assessment.",
+   "why": "There are no official announcements with clear classroom value from the last seven days. Among those from the last 30 days, several of the most useful need a paid licence or have not reached every school yet. Version history is available to any Google account, has official help in Portuguese and answers a question every teacher asks.",
+   "question": "If you could see only one intermediate version of a learner's work, which moment would you choose?",
+   "thumbs": [
+    "What the final text hides",
+    "See how they got there",
+    "3 versions, 1 discovery"
+   ],
+   "facts": {
+    "launch": "Existing feature. The official help page gives no launch date.",
+    "geo": "The official help page mentions no geographical restrictions.",
+    "licence": "Any Google account. Only the Show editors option, not used in this episode, requires certain Google Workspace plans, such as Education Plus.",
+    "limits": "Up to 40 named versions per document and 15 per spreadsheet. Unnamed versions may be merged. With personal accounts, the file owner can delete the history.",
+    "tech": "Computer with a browser and an internet connection. You need edit permission for the file.",
+    "age": "The help page gives no specific age limit. The rules of the Google Account apply and, in school, those of the institution.",
+    "lang": "Interface and official help available in European Portuguese and British English."
+   },
+   "objectives": [
+    "View a document's version history and interpret the changes.",
+    "Name versions that mark stages in the work.",
+    "Use the writing journey as evidence for feedback and self-regulation."
+   ],
+   "audience": "Teachers from upper primary to higher education, and teacher educators. The sample activity is for lower secondary.",
+   "resources": [
+    "Computer with a browser and an internet connection",
+    "Google Docs document written over several sessions",
+    "Three version names agreed with the class",
+    "Sheet or comment for the three-sentence explanation"
+   ],
+   "steps": [
+    "On a computer, open a document that you have permission to edit.",
+    "Choose File > Version history > See version history, or click the Last edit icon at the top right.",
+    "Select a version to see the changes in colour. Expand the groups to find more detailed versions.",
+    "Next to the version, open More (three dots) and select Name this version.",
+    "If you need to recover a version, use More > Make a copy. Click Back to return to the current document."
+   ],
+   "result": "A document with three named versions that both teacher and learner can read as a journey.",
+   "example": "Language class, lower secondary, opinion piece. Learners name three versions: first draft, after feedback and final version. At the end, each learner picks one change and explains, in three sentences, what changed and why.",
+   "value": "Learners see revision as part of writing, and the teacher gains evidence of the effect of feedback.",
+   "prompt": "Act as a lower secondary language teacher. Create a one-page self-reflection sheet for learners who wrote an opinion piece and named three versions: first draft, after feedback and final version. Include: 1) a short instruction for choosing one change; 2) three questions about what changed, why, and its effect on the reader; 3) a list of verbs that help learners justify their choices; 4) an assessment criterion with three levels, focused on the reasoning and not on the number of changes. Write in British English, in short sentences. Do not ask for personal data.",
+   "differentiation": [
+    "Offer sentence starters to learners who need support: 'I changed... because...'.",
+    "Let learners choose between a written, spoken or recorded explanation.",
+    "Ask more advanced learners to compare two changes with opposite effects."
+   ],
+   "inclusion": [
+    "Changes appear in colour: also give the author and date for anyone who cannot tell the colours apart.",
+    "Show the screen enlarged and read aloud what changed.",
+    "Publish the episode with checked captions and a transcript."
+   ],
+   "assessment": [
+    "Check whether the learner identifies a meaningful change and not just a spelling correction.",
+    "Assess how clear the reasoning is: what, why and with what effect.",
+    "Use the 'after feedback' version to see whether your comment was understood."
+   ],
+   "ethics": [
+    "Before they start, tell learners that you will look at the history and why.",
+    "A pasted block of text does not prove copying: ask before you conclude.",
+    "Do not use the history to monitor when learners work at home.",
+    "When recording, use a demonstration document with no real names or learner work."
+   ],
+   "challenge": "Open one of your own documents, name three versions and find the change that improved it most. Share what you discovered with #Segunda5min.",
+   "reflection": "What would change in your feedback if learners knew you would look at the journey and not only the result?"
+  }
+ }
+]

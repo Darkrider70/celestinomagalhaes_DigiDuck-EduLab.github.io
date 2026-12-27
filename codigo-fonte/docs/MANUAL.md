@@ -46,3 +46,24 @@ A declaração reconhece participação. Não é certificação da Google nem fo
 **Símbolo ®.** Ativa em Definições apenas quando o registo da marca estiver confirmado.
 
 **Alterar os textos fixos.** Edita `src/i18n/pt-PT.json` e `en-GB.json`, corre `npm test` e volta a compilar.
+
+## Rubrica «5 minutos a falar de...» (#Segunda5min)
+
+**Página pública.** Menu > 5 minutos a falar de... Mostra a rubrica, os episódios agendados ou publicados, o ensaio com teleponto e o formulário de proposta. O formulário copia o texto ou abre-o no email; nada é enviado sozinho. Para receberes propostas por email, preenche o endereço em Administração > Definições.
+
+**Estúdio.** Administração > Estúdio #Segunda5min.
+
+1. **Próxima semana:** copia o prompt semanal, cola-o num assistente com pesquisa na Web e importa a resposta. A aplicação recusa episódios que não somem 300 segundos.
+2. **Ficha:** professor, autorizações, datas, estado e próximo convidado.
+3. **Guião e ensaio:** edita a fala de cada cena, vê se cabe no tempo e ensaia com o teleponto. As legendas SRT são provisórias: sincroniza-as com a gravação final.
+4. **Materiais:** os 18 materiais da semana e o agradecimento, em Word, PDF, HTML ou num pacote ZIP com as duas línguas e todas as imagens.
+5. **Imagens e vídeo:** 11 formatos, declaração do professor, genéricos e cronómetro.
+6. **Verificação** e **Impacto:** lista antes de publicar e grelha com os números reais.
+
+**Publicar um episódio.** Um episódio só pode ficar Agendado ou Publicado com textos completos nas duas línguas, nome do professor e autorizações de nome, imagem e voz. Publicado exige também a ligação do vídeo. Depois:
+
+1. No Estúdio, descarrega `episodes.json`.
+2. No GitHub, abre a pasta `data`, escolhe Add file > Upload files, larga o ficheiro e confirma.
+3. Passados um ou dois minutos, o episódio aparece na página.
+
+O ficheiro leva só episódios agendados ou publicados e só dados autorizados. O que fazes no Estúdio fica no teu navegador até dares estes passos. O episódio 1 incluído é uma proposta e não aparece na página pública da rubrica, mas qualquer pessoa que abra o Estúdio pode vê-lo.

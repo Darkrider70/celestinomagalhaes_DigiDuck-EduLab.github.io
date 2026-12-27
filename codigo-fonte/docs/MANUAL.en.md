@@ -15,3 +15,11 @@
 **Your data** stays in your browser. Use *Save a copy of your data* and *Restore a copy* to move to another device.
 
 **Editors.** Open Administration from the footer. Complete both languages, then Approve. Publishing requires complete fields, an official Google source and three confirmations.
+
+## '5 Minutes Talking About...' series (#Segunda5min)
+
+**Public page.** Menu > 5 Minutes Talking About... shows the series, scheduled or published episodes, a rehearsal teleprompter and a proposal form. Nothing is sent automatically.
+
+**Studio.** Administration > #Segunda5min Studio. Prepare each episode there: copy the weekly prompt and import the answer, complete the record and permissions, rehearse the script, and export the 18 materials, 11 image formats and draft captions.
+
+**Publishing.** Scheduled or Published episodes need complete text in both languages, the teacher's name and permission for name, image and voice. Published episodes also need the video link. Download `episodes.json` from the Studio and upload it to the `data` folder of the GitHub repository. The file contains scheduled or published episodes only, with authorised data only. Until then, your work stays in your browser. The bundled episode 1 is a proposal: it does not appear on the public series page, but anyone who opens the Studio can see it.

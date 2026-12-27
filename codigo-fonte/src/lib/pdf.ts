@@ -18,23 +18,30 @@ const clean = (s: string) => s.replace(/[^\u0020-\u007E\u00A0-\u017F\u2010-\u202
 
 export class Doc {
   y = 0; private constructor(public d: jsPDF, private sig: string[], private lang: Lang) {}
-  static async create(lang: Lang, conf: SiteConfig, title: string, orientation: 'p' | 'l' = 'p') {
+  static async create(lang: Lang, conf: SiteConfig, title: string, orientation: 'p' | 'l' = 'p', sig = signature(conf.registeredMark, lang)) {
     const { jsPDF } = await import('jspdf'); const d = new jsPDF({ unit: 'mm', format: 'a4', orientation });
     for (const [f, s] of [[reg, 'normal'], [bold, 'bold']] as const) { const n = `Poppins-${s}.ttf`; d.addFileToVFS(n, f.split(',')[1]); d.addFont(n, 'Poppins', s); }
     d.setFont('Poppins', 'normal'); d.setProperties({ title, author: 'Celestino Magalhães', creator: 'DigiDuck EduLab – GEG Portugal' }); d.setLanguage(lang === 'pt' ? 'pt' : 'en-GB');
-    const x = new Doc(d, signature(conf.registeredMark, lang), lang); if (orientation === 'p') x.header(); return x;
+    const x = new Doc(d, sig, lang); if (orientation === 'p') x.header(); return x;
   }
   private header() { const d = this.d; d.addImage(duck, 'PNG', M, 9, 11, 11); d.setFont('Poppins', 'bold').setFontSize(10).setTextColor(...NAVY).text('DigiDuck EduLab', M + 14, 14); d.setFont('Poppins', 'normal').setFontSize(8).setTextColor(...GREY).text('GEG Portugal', M + 14, 18.5); d.addImage(geg, 'PNG', W - M - 17, 7, 17, 14.2); d.setDrawColor(...BLUE).setLineWidth(0.5).line(M, 23, W - M, 23); this.y = 35; }
   newPage() { this.d.addPage(); this.header(); }
   need(h: number) { if (this.y + h > H - 27) this.newPage(); }
   title(s: string, sub?: string) { const d = this.d; d.setFont('Poppins', 'bold').setFontSize(18).setTextColor(...NAVY); for (const l of d.splitTextToSize(clean(s), W - 2 * M) as string[]) { this.need(9); d.text(l, M, this.y); this.y += 8.2; } if (sub) this.p(sub, GREY, 9); this.y += 2; }
   h(s: string) { this.need(18); this.y += 3; this.d.setFont('Poppins', 'bold').setFontSize(11.5).setTextColor(...BLUE); for (const l of this.d.splitTextToSize(clean(s), W - 2 * M) as string[]) { this.d.text(l, M, this.y); this.y += 5.8; } }
+  h3(s: string) { this.need(16); this.y += 1.5; this.d.setFont('Poppins', 'bold').setFontSize(9.5).setTextColor(...NAVY); for (const l of this.d.splitTextToSize(clean(s), W - 2 * M) as string[]) { this.d.text(l, M, this.y); this.y += 5.2; } }
+  /** Tabela simples: larguras proporcionais ao texto, linhas inteiras na mesma página e cabeçalho repetido. */
+  table(head: string[] | null, rows: string[][], first = 0) {
+    const d = this.d, all = head ? [head, ...rows] : rows, n = all[0].length, TW = W - 2 * M; d.setFont('Poppins', 'bold').setFontSize(8.5); const need = all[0].map((_, i) => Math.min(TW * 0.62, Math.max(...all.map((r) => d.getTextWidth(clean(r[i])) + 5), 14))); const sum = need.reduce((a, b) => a + b, 0); const w = first ? [first, TW - first] : need.map((v) => (v / sum) * TW); const lh = 4.4;
+    const row = (r: string[], th: boolean) => { d.setFont('Poppins', th ? 'bold' : 'normal').setFontSize(8.5); const L = r.map((s, i) => d.splitTextToSize(clean(s) || ' ', w[i] - 4) as string[]); const h = Math.max(...L.map((x) => x.length)) * lh + 2.6; const page = d.getNumberOfPages(); this.need(h); if (d.getNumberOfPages() > page && head && !th) row(head, true); let x = M; const top = this.y - 3.6; if (th) d.setFillColor(...NAVY).rect(M, top, TW, h, 'F'); L.forEach((ls, i) => { d.setDrawColor(201, 214, 234).setLineWidth(0.2).rect(x, top, w[i], h); d.setFont('Poppins', th || (!head && i === 0) ? 'bold' : 'normal').setFontSize(8.5).setTextColor(...(th ? ([255, 255, 255] as [number, number, number]) : NAVY)); ls.forEach((t, k) => d.text(t, x + 2, this.y + 0.7 + k * lh)); x += w[i]; }); this.y += h; }; void n;
+    if (head) { this.need(22); row(head, true); } rows.forEach((r) => row(r, false)); this.y += 3.5;
+  }
   p(s: string, color = NAVY, size = 9.5, indent = 0) { const d = this.d; const lh = size * 0.52; for (const para of clean(s).split('\n')) { d.setFont('Poppins', 'normal').setFontSize(size); for (const l of d.splitTextToSize(para || ' ', W - 2 * M - indent) as string[]) { this.need(lh); d.setFont('Poppins', 'normal').setFontSize(size).setTextColor(...color).text(l, M + indent, this.y); this.y += lh; } } this.y += 1.4; }
   li(items: string[], numbered = false) { items.forEach((s, i) => { this.need(6); this.d.setFont('Poppins', 'bold').setFontSize(9.5).setTextColor(...BLUE).text(numbered ? `${i + 1}.` : '•', M + 1, this.y); this.p(s, NAVY, 9.5, 7); }); }
   link(name: string, url: string) { this.need(6); const d = this.d; d.setFont('Poppins', 'normal').setFontSize(8.5).setTextColor(...BLUE); for (const l of d.splitTextToSize(clean(name === url ? url : `${name}: ${url}`), W - 2 * M) as string[]) { this.need(5); d.setFontSize(8.5).setTextColor(...BLUE).textWithLink(l, M, this.y, { url }); this.y += 4.6; } this.y += 1.5; }
   finish(name: string) {
     const d = this.d; const n = d.getNumberOfPages(); const w = d.internal.pageSize.getWidth(), h = d.internal.pageSize.getHeight();
-    for (let i = 1; i <= n; i++) { d.setPage(i); d.setDrawColor(210, 220, 235).setLineWidth(0.2).line(M, h - 21, w - M, h - 21); d.setFont('Poppins', 'normal').setFontSize(7).setTextColor(...GREY); d.text(clean(`${this.sig[0]}  |  ${this.sig[1]}`), M, h - 16.5); d.text(clean(this.sig[2]), M, h - 13); d.text(clean(this.sig[3]), M, h - 9.5); d.text(`${i} / ${n}`, w - M, h - 9.5, { align: 'right' }); }
+    for (let i = 1; i <= n; i++) { d.setPage(i); d.setDrawColor(210, 220, 235).setLineWidth(0.2).line(M, h - 21, w - M, h - 21); d.setFont('Poppins', 'normal').setFontSize(7).setTextColor(...GREY); d.text(clean(`${this.sig[0]}  |  ${this.sig[1]}`), M, h - 16.5); d.text(clean(this.sig[2]), M, h - 13); if (this.sig[3]) d.text(clean(this.sig[3]), M, h - 9.5); d.text(`${i} / ${n}`, w - M, h - 9.5, { align: 'right' }); }
     d.save(`${name}.pdf`);
   }
 }

@@ -1,0 +1,998 @@
+app.slogan|Grandes ideias começam com pequenas peças.|Great ideas start with small bricks.
+app.tagline|Descobrir. Experimentar. Aprender. Partilhar.|Discover. Experiment. Learn. Share.
+meta.desc|Laboratório digital de inovação educativa: novidades Google para a Educação, guiões pedagógicos, prompts e desafios para professores.|A digital laboratory for educational innovation: Google for Education updates, teaching guides, prompts and challenges for educators.
+nav.inicio|Início|Home
+nav.radar|DigiDuck Radar|DigiDuck Radar
+nav.guia|Guião|Guide
+nav.ai|DigiDuck AI|DigiDuck AI
+nav.lab|DigiDuck Lab|DigiDuck Lab
+nav.academy|DigiDuck Academy|DigiDuck Academy
+nav.challenge|DigiDuck Challenge|DigiDuck Challenge
+nav.toolbox|DigiDuck Toolbox|DigiDuck Toolbox
+nav.prompts|DigiDuck Prompt Studio|DigiDuck Prompt Studio
+nav.tv|DigiDuck TV|DigiDuck TV
+nav.weekly|DigiDuck Weekly|DigiDuck Weekly
+nav.passport|DigiDuck Passport|DigiDuck Passport
+nav.connect|DigiDuck Connect|DigiDuck Connect
+nav.ask|Perguntar ao DigiDuck|Ask DigiDuck
+nav.favoritos|Favoritos|Favourites
+nav.sobre|Sobre|About
+nav.definicoes|Definições e privacidade|Settings and privacy
+nav.admin|Administração|Administration
+nav.short.inicio|Início|Home
+nav.short.radar|Radar|Radar
+nav.short.lab|Lab|Lab
+nav.short.passport|Passaporte|Passport
+ui.language|Idioma|Language
+ui.light|Mudar para modo claro|Switch to light mode
+ui.dark|Mudar para modo escuro|Switch to dark mode
+ui.search|Pesquisar na aplicação|Search the application
+ui.doSearch|Pesquisar|Search
+ui.skip|Saltar para o conteúdo|Skip to content
+ui.menu|Menu|Menu
+ui.close|Fechar|Close
+ui.cancel|Cancelar|Cancel
+ui.confirm|Confirmar|Confirm
+ui.save|Guardar|Save
+ui.delete|Eliminar|Delete
+ui.deleted|Eliminado|Deleted
+ui.reset|Limpar campos|Clear fields
+ui.all|Todos|All
+ui.copied|Copiado|Copied
+ui.copyFail|Não foi possível copiar. Seleciona o texto e copia manualmente.|Copying failed. Select the text and copy it manually.
+ui.copyText|Copiar texto|Copy text
+ui.copyLink|Copiar ligação|Copy link
+ui.working|A preparar…|Preparing…
+ui.pdfReady|PDF descarregado|PDF downloaded
+ui.pdfFail|Não foi possível criar o PDF. Tenta novamente ou usa Imprimir.|The PDF could not be created. Try again or use Print.
+ui.newTab|abre num novo separador|opens in a new tab
+ui.mainNav|Navegação principal|Main navigation
+ui.quickNav|Navegação rápida|Quick navigation
+ui.offline|Sem ligação à Internet. Os conteúdos guardados continuam disponíveis.|No Internet connection. Saved content is still available.
+ui.notFound|Esta página não existe. Volta ao início para continuar.|This page does not exist. Return to the home page to continue.
+err.title|Algo falhou nesta página|Something went wrong on this page
+err.text|Os teus dados continuam guardados. Volta a carregar para continuar.|Your data is still saved. Reload to continue.
+err.reload|Voltar ao início|Return to the home page
+alt.geg|Logótipo Google Educator Groups, GEG Portugal Educação: um livro aberto em azul, vermelho, amarelo e verde|Google Educator Groups, GEG Portugal Educação logo: an open book in blue, red, yellow and green
+alt.duck.base|DigiDuck, um pato amarelo de peças de construção, com bico vermelho e olhar curioso|DigiDuck, a yellow building-brick duck with a red beak and a curious look
+alt.duck.radar|DigiDuck Radar, com binóculos ao pescoço|DigiDuck Radar, with binoculars around its neck
+alt.duck.ai|DigiDuck AI, com antena e circuitos luminosos|DigiDuck AI, with an antenna and glowing circuits
+alt.duck.lab|DigiDuck Lab, com óculos de laboratório e um balão de ensaio|DigiDuck Lab, with laboratory goggles and a flask
+alt.duck.detective|DigiDuck Detective, com chapéu e lupa|DigiDuck Detective, with a hat and magnifying glass
+alt.duck.academy|DigiDuck Academy, com chapéu académico|DigiDuck Academy, with a mortarboard
+alt.duck.explorer|DigiDuck Explorer, com capacete espacial|DigiDuck Explorer, with a space helmet
+alt.duck.champion|DigiDuck Champion, com medalha ao pescoço|DigiDuck Champion, with a medal
+alt.duck.safe|DigiDuck Safe, com escudo digital|DigiDuck Safe, with a digital shield
+alt.build|O teu DigiDuck em construção: {n} de 12 peças encaixadas|Your DigiDuck under construction: {n} of 12 bricks in place
+alt.qr|Código QR para {u}|QR code for {u}
+home.message|Olá! Sou o DigiDuck, o teu companheiro de descobertas digitais. Explora comigo as últimas novidades da Google para a Educação, descobre novas estratégias pedagógicas e transforma as tuas ideias em experiências de aprendizagem, peça a peça.|Hello! I'm DigiDuck, your digital discovery companion. Explore the latest Google for Education updates with me, discover new teaching strategies and turn your ideas into learning experiences, one brick at a time.
+home.cta.radar|Explorar novidades|Explore updates
+home.cta.try|Experimentar agora|Try it now
+home.cta.challenge|Desafio da semana|Weekly challenge
+home.cta.ask|Perguntar ao DigiDuck|Ask DigiDuck
+home.lastVerified|Anúncio mais recente|Most recent announcement
+home.countNews|Novidades publicadas|Updates published
+home.countGuides|Guiões pedagógicos|Teaching guides
+home.latest|Novidades mais recentes|Most recent updates
+home.all|Ver todas|See all
+home.weekTool|Ferramenta da semana|Tool of the week
+home.weekChallenge|Desafio da semana|Challenge of the week
+home.progress|O teu progresso|Your progress
+home.pieces|{n} de 12 peças encaixadas|{n} of 12 bricks in place
+home.noProgress|Experimenta um guião ou completa um módulo para encaixares a primeira peça.|Try a guide or complete a module to place your first brick.
+home.featured|Recursos em destaque|Featured resources
+home.f.academy|Seis percursos de microformação|Six microlearning paths
+home.fd.academy|Dezoito módulos de 10 minutos, alinhados com o DigCompEdu.|Eighteen 10-minute modules aligned with DigCompEdu.
+home.f.prompts|Gerador de prompts|Prompt generator
+home.fd.prompts|Dez campos para criar um pedido claro e adaptado à tua turma.|Ten fields to create a clear request adapted to your class.
+home.f.ai|Verificador DigiDuck Safe|DigiDuck Safe checker
+home.fd.ai|Encontra dados pessoais num texto antes de o colares numa IA.|Finds personal data in a text before you paste it into an AI.
+home.f.weekly|Newsletter bilingue|Bilingual newsletter
+home.fd.weekly|Compõe, revê e exporta o DigiDuck Weekly.|Compose, review and export DigiDuck Weekly.
+home.agenda|Agenda do GEG Portugal|GEG Portugal calendar
+home.allEvents|Ver agenda|See calendar
+home.noOwnEvents|Ainda não há eventos próprios do GEG Portugal publicados. Os eventos externos estão identificados como tal.|No GEG Portugal events have been published yet. External events are labelled as such.
+home.noEvents|Sem eventos futuros publicados.|No upcoming events published.
+card.level|nível|level
+card.open|Abrir guião|Open guide
+card.tried|Experimentado|Tried
+radar.intro|As novidades oficiais da Google para a Educação, atualizadas automaticamente e organizadas semana a semana.|Official Google for Education updates, refreshed automatically and organised week by week.
+radar.search|Pesquisar novidades|Search updates
+radar.searchPh|Ex.: vídeo para aula invertida|E.g. video for flipped lesson
+radar.filters|Filtros|Filters
+radar.clear|Limpar filtros|Clear filters
+radar.count|{n} novidades|{n} updates
+radar.count1|1 novidade|1 update
+radar.empty|Nenhum resultado com estes critérios. Retira um filtro ou experimenta outras palavras.|No results for these criteria. Remove a filter or try different words.
+radar.archive|Arquivo|Archive
+radar.archiveNote|Novidades com mais de 30 dias. Passam para aqui sozinhas e continuam consultáveis.|Updates more than 30 days old. They move here automatically and remain available.
+f.period|Período do anúncio|Announcement period
+f.d7|Últimos 7 dias|Last 7 days
+f.d14|Últimos 14 dias|Last 14 days
+f.d30|Últimos 30 dias|Last 30 days
+f.dAll|Todas as datas|All dates
+f.month|Mês e ano|Month and year
+f.tool|Ferramenta|Tool
+f.level|Nível de ensino|Education level
+f.area|Área disciplinar|Subject area
+f.strategy|Estratégia pedagógica|Teaching strategy
+f.difficulty|Dificuldade|Difficulty
+f.time|Tempo necessário|Time needed
+f.upTo|Até {m} minutos|Up to {m} minutes
+f.licence|Tipo de licença|Licence type
+f.availability|Estado de disponibilidade|Availability
+f.digcomp|Competência digital (DigCompEdu)|Digital competence (DigCompEdu)
+f.genai|Inteligência artificial generativa|Generative artificial intelligence
+sync.sources|Fontes oficiais acompanhadas|Official sources followed
+sync.srcOk|recolha bem-sucedida|collected successfully
+sync.srcFail|falhou na última recolha|failed in the last collection
+sync.srcFeed|incluída na recolha semanal|included in the weekly collection
+sync.srcManual|consulta manual|checked manually
+guide.age18|Só para maiores de 18 anos. Não uses esta função com alunos menores.|Over-18s only. Do not use this feature with younger learners.
+guide.soon|Anunciado, mas ainda não disponível. Usa este guião para preparar a decisão.|Announced but not yet available. Use this guide to prepare the decision.
+guide.try|Experimentar ferramenta|Try the tool
+guide.trySoon|Conhecer o Google for Education|Explore Google for Education
+guide.pdf|Descarregar guião em PDF|Download guide as PDF
+guide.print|Imprimir|Print
+guide.share|Partilhar|Share
+guide.shared|Ligação copiada para partilhares|Link copied for sharing
+guide.sharedSource|Copiado com a ligação da fonte oficial. A ligação ao guião exige a versão publicada na Internet.|Copied with the official source link. A link to the guide requires the version published online.
+guide.qr|Gerar código QR|Generate QR code
+guide.qrSave|Descarregar PNG|Download PNG
+guide.qrLocal|Como esta versão corre no teu dispositivo, o código aponta para a fonte oficial. Na versão publicada, apontará para o guião.|Because this version runs on your device, the code points to the official source. In the published version it will point to the guide.
+guide.mark|Marcar como experimentado|Mark as tried
+guide.tried|Experimentado|Tried
+guide.marked|Peça registada no teu Passport|Activity added to your Passport
+guide.unmarked|Registo retirado do Passport|Activity removed from your Passport
+guide.source|Consultar fonte oficial|View official source
+guide.help|Artigo de ajuda|Help article
+guide.missing|Não encontrei este guião. Pode ter sido retirado ou a ligação estar incompleta.|I could not find this guide. It may have been removed or the link may be incomplete.
+guide.toc|Neste guião|In this guide
+guide.official|Informação da fonte oficial|Information from the official source
+guide.suggestion|Sugestão pedagógica DigiDuck|DigiDuck teaching suggestion
+sec.whatsNew|O que há de novo?|What is new?
+sec.why|Porque é relevante para a educação?|Why does it matter for education?
+sec.objectives|Objetivos de aprendizagem|Learning objectives
+sec.audience|Público-alvo|Target audience
+sec.prior|Conhecimentos prévios|Prior knowledge
+sec.resources|Recursos necessários|Resources needed
+sec.availability|Disponibilidade e requisitos|Availability and requirements
+sec.steps|Guia de utilização passo a passo|Step-by-step guide
+sec.example|Exemplo prático de aplicação|Practical example
+sec.prompt|Prompt pronto a utilizar|Ready-to-use prompt
+sec.noPrompt|Não se aplica a esta novidade.|Not applicable to this update.
+sec.scenario|Cenário de aprendizagem|Learning scenario
+sec.inclusion|Estratégias de inclusão|Inclusion strategies
+sec.assessment|Avaliação das aprendizagens|Assessment of learning
+sec.ethics|Cuidados éticos e proteção de dados|Ethics and data protection
+sec.limits|Limitações da ferramenta|Limitations of the tool
+sec.challenge|Desafio do DigiDuck|DigiDuck's challenge
+sec.questions|Questões para reflexão crítica|Questions for critical reflection
+sec.digcomp|Referencial DigCompEdu|DigCompEdu framework
+sec.source|Fonte oficial|Official source
+sec.verified|Data da última verificação|Date of last check
+ai.intro|Inteligência artificial aplicada à educação, com critério: quando usar, como pedir e o que nunca partilhar.|Artificial intelligence applied to education, with judgement: when to use it, how to ask and what never to share.
+ai.light|Semáforo da IA em contexto educativo|A traffic light for AI in education
+ai.green|Avança|Go ahead
+ai.green1|Gerar ideias e exemplos que vais rever.|Generating ideas and examples you will review.
+ai.green2|Adaptar a linguagem de um texto teu.|Adapting the language of your own text.
+ai.green3|Criar perguntas para treino, com correção humana.|Creating practice questions, with human checking.
+ai.amber|Avança com cuidado|Proceed with care
+ai.amber1|Dar feedback com apoio de IA: anonimiza e assina a decisão.|Giving feedback with AI support: anonymise and own the decision.
+ai.amber2|Utilização por alunos: confirma idade mínima e regras da escola.|Use by learners: check the minimum age and school rules.
+ai.amber3|Sínteses de fontes: confirma citações e omissões.|Summaries of sources: check quotations and omissions.
+ai.red|Para|Stop
+ai.red1|Classificar alunos ou decidir percursos de forma automática.|Grading learners or deciding pathways automatically.
+ai.red2|Introduzir nomes, diagnósticos ou dados familiares.|Entering names, diagnoses or family data.
+ai.red3|Acusar um aluno com base num detetor de IA.|Accusing a learner on the basis of an AI detector.
+ai.steps|Cinco passos para uma utilização responsável|Five steps to responsible use
+ai.s1|Intenção|Intention
+ai.sd1|Que aprendizagem quero melhorar?|Which learning do I want to improve?
+ai.s2|Contexto|Context
+ai.sd2|Dou ano, objetivo e limites, sem dados pessoais.|I give year group, aim and limits, with no personal data.
+ai.s3|Verificação|Checking
+ai.sd3|Confirmo factos, fontes e enviesamentos.|I check facts, sources and bias.
+ai.s4|Adaptação|Adaptation
+ai.sd4|Ajusto à turma e à minha voz.|I adjust it to my class and my own voice.
+ai.s5|Transparência|Transparency
+ai.sd5|Digo que usei IA e para quê.|I say that I used AI, and what for.
+ai.news|Novidades de IA|AI updates
+ai.tools|Ferramentas com IA|Tools with AI
+safe.title|Há dados pessoais neste texto?|Is there personal data in this text?
+safe.intro|A análise acontece no teu dispositivo. Nada é enviado. É uma ajuda, não uma garantia: relê sempre.|The check happens on your device. Nothing is sent. It is an aid, not a guarantee: always read it again.
+safe.label|Texto a verificar|Text to check
+safe.waiting|Cola um texto para começar.|Paste a text to begin.
+safe.clean|Não encontrei dados pessoais evidentes. Confirma se o contexto permite identificar alguém.|I found no obvious personal data. Check whether the context could identify someone.
+safe.found|Elementos a rever: {n}|Items to review: {n}
+safe.mask|Ocultar estes elementos|Mask these items
+safe.masked|Elementos ocultados|Items masked
+safe.k.email|Email|Email
+safe.k.phone|Telefone|Telephone
+safe.k.nif|Número com 9 dígitos (possível NIF)|9-digit number (possible tax number)
+safe.k.iban|IBAN|IBAN
+safe.k.postal|Código postal|Postcode
+safe.k.date|Data completa|Full date
+safe.k.name|Possível nome|Possible name
+safe.k.sensitive|Informação sensível|Sensitive information
+lab.intro|Do ecrã para a sala de aula: guiões completos e um construtor de cenários de aprendizagem.|From screen to classroom: complete guides and a learning scenario builder.
+lab.builder|Construtor de cenários|Scenario builder
+lab.builderIntro|Escolhe quatro elementos e obtém uma sequência com tempos. São modelos pedagógicos da aplicação, não texto gerado por IA.|Choose four elements and get a timed sequence. These are teaching templates from the application, not AI-generated text.
+lab.topic|Tema da aula|Lesson topic
+lab.topicHint|Ex.: frações equivalentes|E.g. equivalent fractions
+lab.time|Duração|Duration
+lab.build|Construir cenário|Build scenario
+lab.empty|O teu cenário aparece aqui.|Your scenario will appear here.
+lab.guides|Guiões práticos|Practical guides
+ac.intro|Microformações curtas, uma por cada área do DigCompEdu. Lê, experimenta e verifica.|Short microlearning units, one path for each DigCompEdu area. Read, try and check.
+ac.count|{a} de {b} módulos concluídos|{a} of {b} modules completed
+ac.start|Começar percurso|Start path
+ac.continue|Continuar percurso|Continue path
+ac.review|Rever percurso|Review path
+ac.done|Concluído|Completed
+ac.doneShort|concluído|completed
+ac.task|Tarefa:|Task:
+ac.right|Certo.|Correct.
+ac.wrong|Ainda não. Relê o texto e tenta outra opção.|Not yet. Read the text again and try another option.
+ac.earned|Módulo concluído e registado no Passport|Module completed and added to your Passport
+ch.intro|Missões curtas para experimentar com a turma ou com colegas. Terminam sempre com uma reflexão.|Short missions to try with your class or colleagues. They always end with a reflection.
+ch.all|Todas as missões|All missions
+ch.accept|Aceitar desafio|Accept challenge
+ch.review|Rever reflexão|Review reflection
+ch.done|Concluído|Completed
+ch.hint|A tua resposta fica guardada neste dispositivo e entra no portefólio.|Your answer is saved on this device and added to your portfolio.
+ch.finish|Concluir desafio|Complete challenge
+ch.update|Atualizar reflexão|Update reflection
+ch.completed|Desafio concluído|Challenge completed
+ch.updated|Reflexão atualizada|Reflection updated
+tool.intro|As ferramentas Google mais úteis para ensinar, cada uma com uma ideia para usar já.|The most useful Google tools for teaching, each with an idea to use straight away.
+tool.note|As funções disponíveis dependem da edição do Google Workspace e das definições da tua instituição.|Available features depend on your Google Workspace edition and your institution's settings.
+tool.idea|Experimenta:|Try this:
+tool.open|Abrir ferramenta|Open tool
+tool.news|Ver novidades|See updates
+tool.search|Pesquisar ferramentas|Search tools
+tool.group|Categoria|Category
+tool.count|{n} ferramentas|{n} tools
+tool.showAll|Mostrar todas as ferramentas|Show all tools
+prompt.intro|Trinta prompts originais para ensinar melhor, e um gerador para criares os teus.|Thirty original prompts for better teaching, and a generator to create your own.
+prompt.gen|Gerador de prompts|Prompt generator
+prompt.genIntro|Preenche o que souberes. O prompt fica pronto a copiar, editar e guardar.|Fill in what you know. The prompt will be ready to copy, edit and save.
+prompt.create|Criar prompt|Create prompt
+prompt.editor|Editar prompt|Edit prompt
+prompt.title|Título|Title
+prompt.text|Texto do prompt|Prompt text
+prompt.copy|Copiar prompt|Copy prompt
+prompt.edit|Editar|Edit
+prompt.saved|Prompt guardado|Prompt saved
+prompt.untitled|Prompt sem título|Untitled prompt
+prompt.mine|Os meus prompts|My prompts
+prompt.library|Biblioteca|Library
+prompt.exportAll|Exportar lista (TXT)|Export list (TXT)
+prompt.search|Pesquisar prompts|Search prompts
+prompt.cat|Categoria|Category
+prompt.count|{n} prompts|{n} prompts
+pg.subject|Disciplina|Subject
+pg.year|Ano de escolaridade|Year group
+pg.topic|Tema|Topic
+pg.goals|Objetivos|Objectives
+pg.time|Duração|Duration
+pg.method|Metodologia|Methodology
+pg.needs|Necessidades específicas|Specific needs
+pg.needsHint|Descreve sem identificar ninguém.|Describe without identifying anyone.
+pg.format|Formato da resposta|Response format
+pg.formatHint|Ex.: tabela com tempos|E.g. table with timings
+pg.lang|Idioma da resposta|Response language
+tv.intro|Tutoriais em vídeo, cada um com uma pergunta para ver com atenção.|Video tutorials, each with a question to focus your viewing.
+tv.note|Seleção de vídeos do YouTube, criados por terceiros. Confirma o conteúdo antes de o mostrares a alunos: foram escolhidos pelo título e pela descrição pública.|A selection of YouTube videos made by third parties. Check the content before showing it to learners: they were chosen by title and public description.
+tv.watch|Enquanto vês:|While you watch:
+tv.here|Ver aqui|Watch here
+tv.yt|Abrir no YouTube|Open on YouTube
+tv.en|Em inglês|In English
+tv.fr|Em francês|In French
+tv.pt|Em português|In Portuguese
+weekly.intro|Compõe a newsletter bilingue da semana, revê e exporta. Nada é enviado nem publicado a partir daqui.|Compose this week's bilingual newsletter, review it and export it. Nothing is sent or published from here.
+weekly.pick|Novidades a incluir (até 5)|Updates to include (up to 5)
+weekly.msgPt|Mensagem da mascote em português|Mascot's message in Portuguese
+weekly.msgEn|Mensagem da mascote em inglês|Mascot's message in English
+weekly.msg|Olá! Esta semana trago novidades da Google para a Educação e uma ideia para experimentares já amanhã. Escolhe uma só peça e encaixa-a na tua próxima aula.|Hello! This week I bring Google for Education updates and one idea to try tomorrow. Choose a single brick and fit it into your next lesson.
+weekly.news|Novidades relevantes|Relevant updates
+weekly.noNews|Sem novidades verificadas esta semana.|No verified updates this week.
+weekly.guide|Ler guião completo|Read the full guide
+weekly.prompt|Prompt da semana|Prompt of the week
+weekly.tip|Dica de produtividade|Productivity tip
+weekly.event|Evento em destaque|Featured event
+weekly.noEvent|Sem evento|No event
+weekly.langs|Idiomas da newsletter|Newsletter languages
+weekly.both|Bilingue|Bilingual
+weekly.approve|Revisto e aprovado|Reviewed and approved
+weekly.approveHint|Sem esta confirmação, a newsletter sai com a marca de rascunho.|Without this confirmation, the newsletter is exported with a draft label.
+weekly.draft|Rascunho por aprovar|Draft awaiting approval
+weekly.html|Descarregar HTML|Download HTML
+weekly.preview|Pré-visualização|Preview
+weekly.social|Versões para redes sociais|Social media versions
+weekly.socialIntro|Textos curtos no idioma atual. Copia, revê e publica tu.|Short texts in the current language. Copy, review and publish them yourself.
+weekly.community|Comunidade GEG|GEG community
+weekly.chars|{n} caracteres|{n} characters
+social.li|Que novidades da Google podem mesmo melhorar uma aula? No DigiDuck EduLab, cada anúncio oficial é verificado e transformado num guião pedagógico.|Which Google updates can genuinely improve a lesson? At DigiDuck EduLab, every official announcement is checked and turned into a teaching guide.
+social.q|Para pensar:|To think about:
+social.fb|Já saiu mais uma edição do DigiDuck Weekly! Uma novidade para conhecer e um desafio para experimentar esta semana.|A new edition of DigiDuck Weekly is here! One update to discover and one challenge to try this week.
+social.cm|Olá, comunidade! Aqui ficam as novidades verificadas desta semana, com guião pedagógico para cada uma.|Hello, community! Here are this week's verified updates, each with a teaching guide.
+pass.intro|Cada atividade conta para uma área do DigCompEdu. Completa as doze peças e constrói o teu DigiDuck.|Every activity counts towards a DigCompEdu area. Collect all twelve bricks and build your DigiDuck.
+pass.level|Nível atual|Current level
+pass.next|Faltam {n} peças para {l}.|{n} bricks to go until {l}.
+pass.next1|Falta 1 peça para {l}.|1 brick to go until {l}.
+pass.complete|Construíste o DigiDuck completo.|You have built the complete DigiDuck.
+pass.progress|Progresso da construção|Building progress
+pass.byArea|As seis áreas do DigCompEdu|The six DigCompEdu areas
+pass.area|Área DigCompEdu|DigCompEdu area
+pass.areaCount|{n} atividades|{n} activities
+pass.areaCount1|1 atividade|1 activity
+pass.area0|A primeira atividade dá a primeira peça|The first activity earns the first brick
+pass.area1|Mais {n} para a segunda peça|{n} more for the second brick
+pass.area2|Duas peças conquistadas|Both bricks earned
+pass.badges|Distintivos|Badges
+pass.won|Conquistado|Earned
+pass.locked|Por conquistar|Not yet earned
+pass.reflections|Registos de reflexão|Reflection log
+pass.reflLabel|O que experimentaste e o que aprendeste?|What did you try and what did you learn?
+pass.reflSave|Guardar reflexão|Save reflection
+pass.reflSaved|Reflexão guardada|Reflection saved
+pass.emptyReflections|Ainda não há reflexões.|No reflections yet.
+pass.history|Histórico de atividades|Activity history
+pass.emptyHistory|O teu histórico começa com a primeira atividade.|Your history starts with your first activity.
+pass.docs|Portefólio e declaração|Portfolio and statement
+pass.portfolio|Portefólio DigiDuck|DigiDuck portfolio
+pass.name|Nome a apresentar nos documentos|Name to show on documents
+pass.nameHint|Fica guardado só neste dispositivo.|Stored only on this device.
+pass.needName|Escreve o teu nome antes de descarregares a declaração.|Enter your name before downloading the statement.
+pass.declaration|Descarregar declaração|Download statement
+pass.declNeeds|A declaração fica disponível depois da primeira atividade.|The statement becomes available after your first activity.
+pass.portfolioPdf|Portefólio em PDF|Portfolio as PDF
+pass.backup|Guardar cópia dos dados|Save a copy of your data
+pass.restore|Restaurar cópia|Restore a copy
+pass.restored|Dados restaurados|Data restored
+pass.badFile|Este ficheiro não é uma cópia válida do DigiDuck EduLab.|This file is not a valid DigiDuck EduLab copy.
+pass.reset|Recomeçar passaporte|Restart passport
+pass.resetQ|Apagar todas as atividades e reflexões deste dispositivo? Esta ação não pode ser anulada.|Delete all activities and reflections from this device? This cannot be undone.
+pass.resetDone|Passaporte recomeçado|Passport restarted
+level.starter|DigiDuck Starter|DigiDuck Starter
+level.explorer|DigiDuck Explorer|DigiDuck Explorer
+level.creator|DigiDuck Creator|DigiDuck Creator
+level.innovator|DigiDuck Innovator|DigiDuck Innovator
+level.mentor|DigiDuck Mentor|DigiDuck Mentor
+level.champion|DigiDuck Champion|DigiDuck Champion
+act.guide|Guião experimentado|Guide tried
+act.module|Módulo concluído|Module completed
+act.challenge|Desafio concluído|Challenge completed
+act.reflection|Reflexão|Reflection
+act.prompt|Prompt criado|Prompt created
+act.share|Prática partilhada|Practice shared
+badge.firstBrick|Primeira peça|First brick
+badge.firstBrick.d|Uma atividade concluída|One activity completed
+badge.tester|Experimentador|Experimenter
+badge.tester.d|Três guiões experimentados|Three guides tried
+badge.learner|Aprendente|Learner
+badge.learner.d|Seis módulos concluídos|Six modules completed
+badge.thinker|Pensador|Thinker
+badge.thinker.d|Três reflexões escritas|Three reflections written
+badge.challenger|Desafiador|Challenger
+badge.challenger.d|Três desafios concluídos|Three challenges completed
+badge.sharer|Partilhador|Sharer
+badge.sharer.d|Uma prática descrita|One practice described
+badge.promptsmith|Artesão de prompts|Prompt crafter
+badge.promptsmith.d|Três prompts guardados|Three prompts saved
+badge.allRound|Visão completa|All-rounder
+badge.allRound.d|Uma atividade em cada área|One activity in every area
+decl.title|Declaração de participação|Statement of participation
+decl.for|Reconhece-se a participação de|This recognises the participation of
+decl.body|na iniciativa DigiDuck EduLab – GEG Portugal, com {n} atividades autorregistadas entre {from} e {to}. Nível alcançado: {level}, com {pieces} de 12 peças.|in the DigiDuck EduLab – GEG Portugal initiative, with {n} self-recorded activities between {from} and {to}. Level reached: {level}, with {pieces} of 12 bricks.
+decl.role|Conceção e coordenação pedagógica, GEG Leader – GEG Portugal|Pedagogical design and coordination, GEG Leader – GEG Portugal
+disclaimer.cert|Documento gerado pelo participante, com base em atividades registadas pelo próprio. Reconhece a participação na iniciativa. Não constitui certificação oficial da Google, nem acreditação de formação contínua.|Document generated by the participant, based on self-recorded activities. It recognises participation in the initiative. It is neither official Google certification nor accredited professional development.
+disclaimer.short|Iniciativa educativa independente da comunidade GEG Portugal. Não é um produto oficial da Google. As marcas de terceiros pertencem aos respetivos titulares.|An independent educational initiative of the GEG Portugal community. It is not an official Google product. Third-party trademarks belong to their respective owners.
+disclaimer.long|O DigiDuck EduLab é uma iniciativa educativa independente, desenvolvida no âmbito da comunidade GEG Portugal. Não é um produto oficial da Google, nem é patrocinado ou certificado pela Google.|DigiDuck EduLab is an independent educational initiative developed within the GEG Portugal community. It is not an official Google product, nor is it sponsored or certified by Google.
+disclaimer.marks|Google, Google Workspace, Google Classroom, Gemini, YouTube e as restantes designações são marcas dos respetivos titulares. LEGO é uma marca do Grupo LEGO, que não patrocina, autoriza nem apoia esta iniciativa.|Google, Google Workspace, Google Classroom, Gemini, YouTube and other names are trademarks of their respective owners. LEGO is a trademark of the LEGO Group, which does not sponsor, authorise or endorse this initiative.
+disclaimer.tm|O símbolo ™ identifica a designação DigiDuck EduLab como marca usada pelo autor e não significa que esteja registada.|The ™ symbol identifies DigiDuck EduLab as a mark used by the author and does not mean that it is registered.
+disclaimer.reg|O símbolo ® indica que o registo da marca foi confirmado pelo autor.|The ® symbol indicates that the author has confirmed registration of the mark.
+pdf.legend|As secções 1, 7, 19 e 20 apresentam informação da fonte oficial. As restantes são sugestões pedagógicas do DigiDuck EduLab.|Sections 1, 7, 19 and 20 present information from the official source. The others are DigiDuck EduLab teaching suggestions.
+pdf.qr|Lê o código para abrir a fonte oficial:|Scan the code to open the official source:
+pdf.portfolioIntro|Nível atual: {level}. Peças conquistadas: {pieces} de 12.|Current level: {level}. Bricks earned: {pieces} of 12.
+co.intro|Agenda, práticas partilhadas e ligações da comunidade.|Calendar, shared practice and community links.
+co.links|Canais da comunidade|Community channels
+co.noLinks|As ligações dos canais do GEG Portugal ainda não foram definidas. Podem ser acrescentadas em Administração, Definições.|The GEG Portugal channel links have not been set yet. They can be added under Administration, Settings.
+ev.site|Página do evento|Event page
+ev.ics|Guardar no calendário|Save to calendar
+ev.past|Eventos anteriores|Past events
+ev.guide_open|Guiões abertos|Guides opened
+ev.guide_tried|Guiões experimentados|Guides tried
+ev.prompt_copy|Prompts copiados|Prompts copied
+ev.pdf|PDF descarregados|PDFs downloaded
+ev.ask|Perguntas ao DigiDuck|Questions to DigiDuck
+ev.challenge_done|Desafios concluídos|Challenges completed
+sh.title|Partilha uma experiência|Share an experience
+sh.introLocal|Descreve uma prática e copia o texto para o partilhares na comunidade. Nesta versão, o registo fica só no teu dispositivo.|Describe a practice and copy the text to share it with the community. In this version, the record stays on your device only.
+sh.introServer|Descreve uma prática. A equipa editorial lê cada texto antes de qualquer publicação.|Describe a practice. The editorial team reads every text before anything is published.
+sh.name|Título da prática|Title of the practice
+sh.ctx|Contexto|Context
+sh.ctxHint|Nível de ensino, objetivo e condições.|Education level, aim and conditions.
+sh.did|O que fizeste|What you did
+sh.result|O que resultou e o que mudarias|What worked and what you would change
+sh.author|Autoria (opcional)|Author (optional)
+sh.consent|Confirmo que o texto não identifica alunos nem inclui dados pessoais de terceiros.|I confirm that the text does not identify learners or include other people's personal data.
+sh.save|Guardar no portefólio|Save to portfolio
+sh.send|Enviar para revisão|Send for review
+sh.sent|Enviado para revisão editorial|Sent for editorial review
+sh.savedLocal|Guardado no teu portefólio|Saved to your portfolio
+sh.fail|Não foi possível enviar. O texto continua no formulário.|It could not be sent. The text is still in the form.
+ask.intro|Procura ferramentas, novidades, prompts e cenários nos conteúdos verificados da aplicação.|Find tools, updates, prompts and scenarios in the application's verified content.
+ask.modeLocal|Modo local: pesquiso os conteúdos desta aplicação e não uso IA generativa. As respostas são excertos verificados e modelos pedagógicos.|Local mode: I search this application's content and do not use generative AI. Answers are verified extracts and teaching templates.
+ask.modeAi|Respostas geradas com a API Gemini a partir dos conteúdos verificados. Podem conter erros: confirma sempre na fonte.|Answers generated with the Gemini API from verified content. They may contain errors: always check the source.
+ask.hello|Olá! Diz-me o que queres ensinar ou descobrir. Se eu não conseguir confirmar algo, digo-te.|Hello! Tell me what you want to teach or discover. If I cannot confirm something, I will say so.
+ask.suggest|Para começar|To get started
+ask.q1|Quais são as últimas novidades?|What are the latest updates?
+ask.q2|Cria um cenário de aprendizagem invertida sobre fotossíntese|Create a flipped learning scenario on photosynthesis
+ask.q3|Como posso usar o Google Vids em aula?|How can I use Google Vids in class?
+ask.q4|Sugere prompts para avaliação formativa|Suggest prompts for formative assessment
+ask.q5|Que cuidados devo ter com dados pessoais?|What should I be careful about with personal data?
+ask.q6|O áudio imersivo pode ser usado com menores?|Can immersive audio be used with under-18s?
+ask.label|Escreve a tua pergunta|Type your question
+ask.send|Perguntar|Ask
+ask.thinking|O DigiDuck está a consultar os conteúdos…|DigiDuck is looking through the content…
+ask.byLocal|DigiDuck, a partir dos conteúdos verificados|DigiDuck, from verified content
+ask.byAi|DigiDuck, com IA Gemini|DigiDuck, with Gemini AI
+ask.byFallback|O serviço de IA não respondeu. Resposta em modo local|The AI service did not respond. Answer in local mode
+ask.think|Para refletires|To reflect on
+ask.sources|Fontes|Sources
+ask.privacy|Não escrevas nomes nem dados pessoais de alunos.|Do not enter learners' names or personal data.
+ask.clear|Começar nova conversa|Start a new conversation
+fav.intro|Tudo o que guardaste para voltar a usar.|Everything you saved to use again.
+fav.empty|Ainda não guardaste nada. Usa a estrela nos cartões.|You have not saved anything yet. Use the star on any card.
+fav.add|Guardar nos favoritos|Save to favourites
+fav.remove|Retirar dos favoritos|Remove from favourites
+fav.added|Guardado nos favoritos|Saved to favourites
+fav.removed|Retirado dos favoritos|Removed from favourites
+fav.prompts|Prompts|Prompts
+fav.tools|Ferramentas|Tools
+fav.challenges|Desafios|Challenges
+fav.learn|Percursos e vídeos|Paths and videos
+kind.news|Guião pedagógico|Teaching guide
+kind.prompt|Prompt|Prompt
+kind.tool|Ferramenta|Tool
+kind.challenge|Desafio|Challenge
+kind.module|Módulo da Academy|Academy module
+kind.video|Vídeo no YouTube|YouTube video
+kinds.news|Guiões pedagógicos|Teaching guides
+kinds.prompt|Prompts|Prompts
+kinds.tool|Ferramentas|Tools
+kinds.module|Módulos da Academy|Academy modules
+kinds.challenge|Desafios|Challenges
+kinds.video|Vídeos|Videos
+search.title|Resultados para «{q}»|Results for “{q}”
+search.count|{n} resultados|{n} results
+search.empty|Sem resultados. Experimenta outras palavras ou pergunta ao DigiDuck.|No results. Try different words or ask DigiDuck.
+sv.store|Dados guardados neste dispositivo|Data saved on this device
+sv.storeOk|Favoritos, progresso e reflexões ficam no navegador.|Favourites, progress and reflections stay in your browser.
+sv.storeMem|O navegador bloqueou o armazenamento: os dados perdem-se ao fechar. Guarda uma cópia no Passport.|Your browser has blocked storage: data is lost when you close it. Save a copy from the Passport.
+sv.offline|Utilização sem Internet|Offline use
+sv.offlineHosted|Os conteúdos ficam disponíveis depois da primeira visita.|Content is available after your first visit.
+sv.offlineFile|Este ficheiro funciona sem Internet. As ligações externas e os vídeos precisam dela.|This file works without the Internet. External links and videos need a connection.
+sv.install|Instalação como aplicação|Installation as an application
+sv.installHosted|Disponível a partir do navegador.|Available from your browser.
+sv.installFile|Exige a versão publicada na Internet (HTTPS).|Requires the version published online (HTTPS).
+sv.firebase|Base de dados e contas de editor (Firebase)|Database and editor accounts (Firebase)
+sv.firebaseOff|Não configurada nesta versão. Exige servidor.|Not configured in this version. Requires a server.
+sv.ai|Respostas com a API Gemini|Answers with the Gemini API
+sv.aiOff|Não configuradas. O Ask DigiDuck funciona em modo local.|Not configured. Ask DigiDuck runs in local mode.
+sv.on|Configurado.|Configured.
+about.title|Sobre o DigiDuck EduLab|About DigiDuck EduLab
+about.p1|O DigiDuck EduLab é uma iniciativa de inovação pedagógica idealizada e coordenada por Celestino Magalhães, GEG Leader do GEG Portugal, professor do Ensino Superior e investigador na área da Tecnologia Educativa.|DigiDuck EduLab is a pedagogical innovation initiative conceived and coordinated by Celestino Magalhães, GEG Leader of GEG Portugal, higher education lecturer and researcher in Educational Technology.
+about.p2|Inspirado na construção do conhecimento peça a peça, este laboratório digital pretende aproximar os educadores das tecnologias emergentes, promovendo a experimentação, a reflexão crítica, a criatividade e a partilha de práticas pedagógicas.|Inspired by the idea of building knowledge brick by brick, this digital laboratory aims to bring educators closer to emerging technologies by encouraging experimentation, critical reflection, creativity and the sharing of teaching practice.
+about.p3|Através do DigiDuck, os professores são convidados a descobrir novas ferramentas, explorar o seu potencial educativo e construir, em comunidade, experiências de aprendizagem mais significativas, inclusivas e inovadoras.|Through DigiDuck, teachers are invited to discover new tools, explore their educational potential and build, as a community, learning experiences that are more meaningful, inclusive and innovative.
+about.author|Autor, idealizador e coordenador|Author, creator and coordinator
+about.role2|Professor Adjunto do Instituto Piaget|Adjunct Professor at Instituto Piaget
+about.role3|Investigador em Tecnologia Educativa|Researcher in Educational Technology
+about.mission|Missão|Mission
+about.m1|Desenvolvimento profissional docente|Teachers' professional development
+about.m2|Literacia digital|Digital literacy
+about.m3|Literacia em inteligência artificial|Artificial intelligence literacy
+about.m4|Pensamento crítico|Critical thinking
+about.m5|Criatividade|Creativity
+about.m6|Aprendizagem cooperativa|Cooperative learning
+about.m7|Aprendizagem invertida|Flipped learning
+about.m8|Educação inclusiva|Inclusive education
+about.m9|Avaliação formativa|Formative assessment
+about.m10|Cidadania digital|Digital citizenship
+about.m11|Utilização ética e responsável da tecnologia|Ethical and responsible use of technology
+about.indep|Independência e marcas|Independence and trademarks
+about.method|Como verificamos os conteúdos|How we check content
+about.method1|Os guiões escritos pela equipa partem do anúncio original da Google e indicam data, disponibilização, licença e limitações. A última verificação foi a {d}. A azul está a informação da fonte oficial; a amarelo, as sugestões pedagógicas.|The guides written by the team start from Google's original announcement and state the date, rollout, licence and limitations. The last check was on {d}. Blue marks information from the official source; yellow marks teaching suggestions.
+about.method2|Os textos pedagógicos foram preparados com apoio de inteligência artificial e devem ser revistos pelo coordenador editorial antes da publicação. Os planos e as datas da Google podem mudar: confirma sempre na fonte.|The teaching texts were prepared with the support of artificial intelligence and should be reviewed by the editorial coordinator before publication. Google's plans and dates may change: always check the source.
+about.services|Estado dos serviços|Service status
+set.intro|Ajusta a leitura, instala a aplicação e controla os teus dados.|Adjust your reading experience, install the application and control your data.
+set.theme|Aspeto|Appearance
+set.system|Seguir o dispositivo|Follow the device
+set.light|Claro|Light
+set.dark|Escuro|Dark
+set.motion|Movimento|Motion
+set.reduced|Reduzido|Reduced
+set.text|Tamanho do texto|Text size
+set.normal|Normal|Normal
+set.large|Grande|Large
+set.install|Instalar no dispositivo|Install on your device
+set.installHow|Em Chrome e Edge, usa o botão. No iPhone e no iPad, abre no Safari, escolhe Partilhar e depois Adicionar ao ecrã principal.|In Chrome and Edge, use the button. On iPhone and iPad, open it in Safari, choose Share and then Add to Home Screen.
+set.installBtn|Instalar aplicação|Install application
+set.installManual|Abre o menu do navegador e escolhe Instalar ou Adicionar ao ecrã principal.|Open your browser menu and choose Install or Add to Home Screen.
+set.privacy|Privacidade|Privacy
+set.priv1|Não precisas de conta. O teu nome, favoritos, reflexões e progresso ficam só neste navegador.|You do not need an account. Your name, favourites, reflections and progress stay in this browser only.
+set.priv2|Não há publicidade nem cookies de rastreio criados por esta aplicação. Para mostrar novidades, o navegador contacta o blogue oficial da Google. As ligações externas seguem as regras de cada serviço.|This application creates no advertising or tracking cookies. To show updates, your browser contacts Google's official blog. External links follow each service's own rules.
+set.metrics|Permitir contagens anónimas de utilização (por exemplo, quantos guiões são abertos), sem identificador nem conteúdo.|Allow anonymous usage counts (for example, how many guides are opened), with no identifier or content.
+set.erase|Apagar todos os meus dados|Delete all my data
+set.eraseQ|Apagar favoritos, progresso, reflexões, prompts e edições locais deste dispositivo? Esta ação não pode ser anulada.|Delete favourites, progress, reflections, prompts and local edits from this device? This cannot be undone.
+set.erased|Dados apagados|Data deleted
+st.draft|Rascunho|Draft
+st.published|Publicado|Published
+st.rejected|Rejeitado|Rejected
+st.archived|Arquivado|Archived
+ad.intro|Área editorial de Celestino Magalhães e dos editores autorizados.|Editorial area for Celestino Magalhães and authorised editors.
+ad.local|Modo editorial local: as alterações ficam só neste navegador e não há palavra-passe, porque nada aqui altera o que os outros veem. Exporta em JSON para as levares para a versão publicada. O acesso protegido com conta Google fica ativo quando configurares o Firebase.|Local editorial mode: changes stay in this browser only and there is no password, because nothing here changes what others see. Export as JSON to take them to the published version. Protected access with a Google account becomes active when you configure Firebase.
+ad.needLogin|Inicia sessão com uma conta de editor autorizada.|Sign in with an authorised editor account.
+ad.notEditor|Esta conta não tem permissão de editor. Pede acesso ao coordenador.|This account does not have editor permission. Ask the coordinator for access.
+ad.signIn|Iniciar sessão com o Google|Sign in with Google
+ad.signOut|Terminar sessão|Sign out
+ad.signedAs|Sessão iniciada: {e}|Signed in as {e}
+ad.loginFail|Não foi possível iniciar sessão. Tenta novamente.|Sign-in failed. Try again.
+ad.loadFail|Não foi possível carregar os conteúdos do servidor.|The server content could not be loaded.
+ad.areas|Áreas de administração|Administration areas
+ad.t.panel|Indicadores|Indicators
+ad.t.news|Novidades e guiões|Updates and guides
+ad.t.challenges|Desafios|Challenges
+ad.t.events|Eventos|Events
+ad.t.settings|Definições|Settings
+ad.t.data|Importar e exportar|Import and export
+ad.content|Conteúdos|Content
+ad.usage|Utilização anónima (30 dias)|Anonymous usage (30 days)
+ad.usageLocal|Atividade neste dispositivo|Activity on this device
+ad.usageNote|Só inclui quem aceitou as contagens anónimas.|Only includes people who accepted anonymous counts.
+ad.usageLocalNote|Os indicadores de todos os utilizadores exigem a versão com servidor.|Indicators for all users require the server version.
+ad.noUsage|Ainda não há dados de utilização.|No usage data yet.
+ad.collector|Recolha automática|Automatic collection
+ad.collectorOn|O servidor corre todos os dias às 08h00, hora de Lisboa. Publica os guiões completos gerados por IA, identificados como não revistos; os incompletos ficam em rascunho.|The server runs every day at 08:00, Lisbon time. It publishes complete AI-generated guides, labelled as not reviewed; incomplete ones stay as drafts.
+ad.collectorOff|Os anúncios oficiais entram sozinhos em cada visita. A rotina semanal do repositório acrescenta as outras fontes e, com chave Gemini, guiões completos.|Official announcements arrive automatically on each visit. The repository's weekly routine adds the other sources and, with a Gemini key, complete guides.
+ad.collectNow|Recolher agora|Collect now
+ad.collected|Recolha concluída. Novos rascunhos: {n}|Collection complete. New drafts: {n}
+ad.collectFail|A recolha falhou. Consulta o registo do servidor.|Collection failed. Check the server log.
+ad.shares|Experiências enviadas pela comunidade|Experiences sent by the community
+ad.status|Estado|Status
+ad.newNews|Nova novidade|New update
+ad.editNews|Editar novidade|Edit update
+ad.edit|Editar|Edit
+ad.approve|Aprovar|Approve
+ad.reject|Rejeitar|Reject
+ad.archive|Arquivar|Archive
+ad.rejected|Conteúdo rejeitado|Content rejected
+ad.archived|Conteúdo arquivado|Content archived
+ad.publish|Publicar|Publish
+ad.published|Conteúdo publicado|Content published
+ad.saved|Guardado|Saved
+ad.saveFail|Não foi possível guardar. Verifica a ligação e as permissões.|It could not be saved. Check your connection and permissions.
+ad.none|Sem conteúdos neste estado.|No content with this status.
+ad.blocked|Ainda não pode ser publicado:|It cannot be published yet:
+ad.beforePublish|Antes de publicar, falta:|Before publishing, complete:
+ad.checkIntro|Confirma antes de publicar:|Confirm before publishing:
+ad.check1|Li o anúncio original e a data está correta.|I have read the original announcement and the date is correct.
+ad.check2|Licença, disponibilidade e limites correspondem à fonte.|Licence, availability and limits match the source.
+ad.check3|Revi os textos em português e em inglês.|I have reviewed the texts in Portuguese and English.
+ad.review|A confirmar neste rascunho:|To confirm in this draft:
+ad.pDate|Data do anúncio inválida|Invalid announcement date
+ad.pFuture|A data do anúncio é futura|The announcement date is in the future
+ad.pSource|A fonte não é um domínio oficial da Google com https|The source is not an official Google domain using https
+ad.pTags|Falta nível de ensino ou competência DigCompEdu|Education level or DigCompEdu competence missing
+ad.pMissing|campos por preencher:|fields to complete:
+ad.announced|Data do anúncio|Announcement date
+ad.sourceName|Nome da fonte|Source name
+ad.tryUrl|Endereço da ferramenta|Tool address
+ad.minutes|Minutos|Minutes
+ad.age18|Só maiores de 18 anos|Over-18s only
+ad.image|Imagem do cartão (opcional)|Card image (optional)
+ad.imagePick|Escolher imagem|Choose image
+ad.imageRemove|Retirar imagem|Remove image
+ad.imageFail|Não foi possível ler esta imagem.|This image could not be read.
+ad.perLine|um por linha|one per line
+ad.translateManual|Tradução manual: preenche as duas colunas. A tradução assistida exige a API Gemini no servidor.|Manual translation: complete both columns. Assisted translation requires the Gemini API on the server.
+ad.translated|Tradução criada. Revê antes de guardar.|Translation created. Review it before saving.
+ad.translateFail|Não foi possível traduzir. Os textos mantêm-se.|Translation failed. Your texts are unchanged.
+ad.leave|Sair sem guardar|Leave without saving
+ad.leaveQ|Sair e perder as alterações desta novidade?|Leave and lose the changes to this update?
+ad.newChallenge|Novo desafio|New challenge
+ad.newEvent|Novo evento|New event
+ad.start|Início|Start
+ad.end|Fim|End
+ad.own|Evento organizado pelo GEG Portugal|Event organised by GEG Portugal
+ad.badDates|A data de fim é anterior à de início.|The end date is before the start date.
+ad.reg|Usar ® em vez de ™|Use ® instead of ™
+ad.regHint|Ativa apenas depois de confirmado o registo da marca. Muda em toda a aplicação e nos documentos.|Turn on only once registration of the mark is confirmed. It changes throughout the application and in documents.
+ad.regQ|O registo da marca DigiDuck EduLab está confirmado? O símbolo ® só pode ser usado com marcas registadas.|Is registration of the DigiDuck EduLab mark confirmed? The ® symbol may be used only with registered marks.
+ad.regYes|Está confirmado|It is confirmed
+ad.siteUrl|Endereço público da aplicação|Public address of the application
+ad.siteUrlHint|Usado nos códigos QR, partilhas e newsletter. Ex.: https://digiduck-edulab.web.app|Used in QR codes, sharing and the newsletter. E.g. https://digiduck-edulab.web.app
+ad.links|Canais da comunidade|Community channels
+ad.linksHint|Um por linha, no formato: Nome - barra vertical - https://endereço|One per line, in the format: Name - vertical bar - https://address
+ad.export|Exportar|Export
+ad.exportHint|Leva os conteúdos para outra instalação ou para uma folha de cálculo.|Take the content to another installation or a spreadsheet.
+ad.csvNews|CSV: novidades|CSV: updates
+ad.import|Importar|Import
+ad.importHint|Aceita JSON exportado daqui ou do modelo Google Sheets. As novidades entram como rascunho.|Accepts JSON exported from here or from the Google Sheets template. Updates are added as drafts.
+ad.importPick|Escolher ficheiro JSON|Choose JSON file
+ad.imported|Itens importados: {n}|Items imported: {n}
+ad.discard|Repor conteúdos originais|Restore original content
+ad.discardHint|Elimina as edições locais deste navegador e volta aos conteúdos incluídos na aplicação.|Removes local edits from this browser and returns to the content supplied with the application.
+ad.discardQ|Eliminar todas as edições locais? Exporta primeiro, se quiseres guardá-las.|Remove all local edits? Export first if you want to keep them.
+ad.discarded|Conteúdos originais repostos|Original content restored
+ed.title|Título|Title
+ed.summary|Resumo|Summary
+ed.rollout|Disponibilização|Rollout
+ed.licenceText|Licença necessária|Licence required
+ed.whatsNew|O que há de novo|What is new
+ed.why|Relevância para a educação|Relevance for education
+ed.objectives|Objetivos|Objectives
+ed.audience|Público-alvo|Audience
+ed.prior|Conhecimentos prévios|Prior knowledge
+ed.resources|Recursos|Resources
+ed.steps|Passos|Steps
+ed.example|Exemplo prático|Practical example
+ed.prompt|Prompt (opcional)|Prompt (optional)
+ed.scenarioTitle|Título do cenário|Scenario title
+ed.scenarioPhases|Fases do cenário|Scenario phases
+ed.inclusion|Inclusão|Inclusion
+ed.assessment|Avaliação|Assessment
+ed.ethics|Ética e dados|Ethics and data
+ed.limits|Limitações|Limitations
+ed.challenge|Desafio do DigiDuck|DigiDuck's challenge
+ed.questions|Questões para reflexão|Reflection questions
+ed.description|Descrição|Description
+ed.reflectionQ|Pergunta de reflexão|Reflection question
+ed.place|Local|Place
+date.today|Hoje é|Today is
+date.week|Semana {n}: {r}|Week {n}: {r}
+live.busy|A verificar novidades…|Checking for updates…
+live.wait|Novidades por verificar|Updates not checked yet
+live.never|Sem ligação às fontes: mostramos as novidades guardadas|No connection to the sources: showing saved updates
+live.failed|A última tentativa falhou.|The last attempt failed.
+live.today|Fontes verificadas hoje às {h}|Sources checked today at {h}
+live.on|Fontes verificadas a {d}, às {h}|Sources checked on {d} at {h}
+live.refresh|Verificar novidades agora|Check for updates now
+home.thisWeek|Novidades desta semana ({r})|This week's updates ({r})
+home.quietWeek|Ainda não há anúncios na semana de {r}.|There are no announcements yet for the week of {r}.
+radar.thisWeek|Esta semana ({r})|This week ({r})
+radar.lastWeek|Semana passada ({r})|Last week ({r})
+radar.earlier|Semanas anteriores|Earlier weeks
+radar.quiet|Ainda não há anúncios relevantes esta semana. Assim que a Google publicar, aparecem aqui sem fazeres nada.|There are no relevant announcements yet this week. As soon as Google publishes one, it will appear here without you doing anything.
+sync.how|Esta página atualiza-se sozinha a partir das fontes oficiais da Google.|This page updates itself from Google's official sources.
+sync.weekly|Recolha semanal: {d}.|Weekly collection: {d}.
+sync.srcLive|lida em cada visita|read on every visit
+up.chip|Novidade automática|Automatic update
+up.aiChip|Guião gerado por IA|AI-generated guide
+up.changedChip|Fonte alterada|Source changed
+up.open|Ver e usar em aula|View and use in class
+up.read|Ler anúncio oficial|Read official announcement
+up.translate|Ler em português (Google Tradutor)|Read in Portuguese (Google Translate)
+up.announced|Anunciado a {d}.|Announced on {d}.
+up.edited|A Google alterou o texto a {d}.|Google edited the text on {d}.
+up.auto|Este anúncio entrou automaticamente a partir da fonte oficial. Ainda não tem guião pedagógico revisto: confirma licença, idade mínima e disponibilidade antes de o usares.|This announcement was added automatically from the official source. It has no reviewed teaching guide yet: check the licence, minimum age and availability before using it.
+up.aiNote|Guião gerado automaticamente por IA a partir do anúncio oficial, ainda sem revisão humana. Confirma os factos na fonte antes de o usares.|This guide was generated automatically by AI from the official announcement and has not been reviewed by a person yet. Check the facts at the source before using it.
+up.changed|A Google alterou o anúncio a {d}, depois da verificação de {v}. Confirma os detalhes na fonte oficial.|Google changed the announcement on {d}, after our check on {v}. Confirm the details at the official source.
+up.says|O que há de novo|What is new
+up.excerpt|Início do texto original. Fonte: {s}.|Opening of the original text. Source: {s}.
+up.noSummary|O resumo ainda não está disponível. Lê o anúncio oficial para conheceres os detalhes.|The summary is not available yet. Read the official announcement for details.
+up.use|Uma base para levar à aula|A starting point for the classroom
+up.useNote|Modelo pedagógico da aplicação para esta ferramenta. Adapta-o depois de leres o anúncio.|A teaching template from the application for this tool. Adapt it once you have read the announcement.
+up.lab|Personalizar no Lab|Customise in the Lab
+up.before|Antes de usar|Before you use it
+up.c1|A minha instituição tem a edição ou licença indicada na fonte?|Does my institution have the edition or licence stated at the source?
+up.c2|A função já chegou à minha conta, ou a disponibilização é gradual?|Has the feature reached my account, or is the rollout gradual?
+up.c3|Há idade mínima ou definições que dependam do administrador?|Is there a minimum age, or are there settings controlled by the administrator?
+up.c4|Consigo usá-la sem introduzir dados pessoais de alunos?|Can I use it without entering learners' personal data?
+up.c5|Que aprendizagem melhora, e como vou saber?|Which learning does it improve, and how will I know?
+kind.update|Novidade automática|Automatic update
+kinds.update|Novidades automáticas|Automatic updates
+sv.live|Novidades oficiais em cada visita|Official updates on every visit
+sv.liveOn|Ativas. O navegador lê o blogue Google Workspace Updates e guarda uma cópia para uso offline.|Active. The browser reads the Google Workspace Updates blog and keeps a copy for offline use.
+sv.liveOff|Sem ligação neste momento. A aplicação mostra a última cópia guardada.|Not connected at the moment. The application shows the last saved copy.
+sv.weekly|Recolha semanal das outras fontes|Weekly collection from the other sources
+sv.weeklyOn|Recebida do repositório.|Received from the repository.
+sv.weeklyOff|Só na versão publicada na Internet.|Only in the version published online.
+ad.liveCount|Anúncios automáticos disponíveis agora: {n}.|Automatic announcements available now: {n}.
+nav.5min|5 minutos a falar de...|5 Minutes Talking About...
+nav.estudio|Estúdio #Segunda5min|#Segunda5min Studio
+alt.duck.presenter|DigiDuck Presenter, com auscultadores, microfone e cronómetro digital|DigiDuck Presenter, with headphones, a microphone and a digital timer
+kind.episode|Episódio #Segunda5min|#Segunda5min episode
+kinds.episode|Episódios|Episodes
+tv.tutorials|Tutoriais em vídeo|Video tutorials
+s5.name|5 minutos a falar de...|5 Minutes Talking About...
+s5.presents|DigiDuck EduLab apresenta|DigiDuck EduLab presents
+s5.intro|Todas as segundas-feiras, um professor mostra aos colegas uma ferramenta ou uma prática que funciona, em cinco minutos cronometrados. O DigiDuck recebe e o professor é o protagonista.|Every Monday, one teacher shows colleagues a tool or a practice that works, in five timed minutes. DigiDuck hosts and the teacher takes centre stage.
+s5.banner|Uma rubrica semanal feita por professores, para professores. O primeiro episódio está em preparação.|A weekly series made by teachers, for teachers. The first episode is in preparation.
+s5.discover|Conhecer a rubrica|Discover the series
+s5.cta.rehearse|Ensaiar os meus 5 minutos|Rehearse my 5 minutes
+s5.cta.join|Quero participar|I want to take part
+s5.cta.opener|Ver o genérico|Watch the opening titles
+s5.openerNote|Genérico original da rubrica, com som.|Original opening titles for the series, with sound.
+s5.nextIs|Próximo episódio: {d}.|Next episode: {d}.
+s5.isToday|Hoje há episódio novo.|There is a new episode today.
+s5.everyMonday|À segunda-feira, depois da estreia.|On Mondays, once the series starts.
+s5.episodes|Episódios|Episodes
+s5.none|O primeiro episódio está em preparação. O tema e o professor são anunciados aqui quando estiverem confirmados.|The first episode is in preparation. The topic and the teacher will be announced here once confirmed.
+s5.how|O que acontece em 300 segundos|What happens in 300 seconds
+s5.howIntro|Cada peça tem a largura do tempo que ocupa. Metade do episódio é demonstração.|Each brick is as wide as the time it takes. Half of the episode is demonstration.
+s5.seg.opening|Genérico de abertura|Opening titles
+s5.seg.guest|Apresentação do professor|Meet the teacher
+s5.seg.challenge|O desafio pedagógico|The teaching challenge
+s5.seg.demo|Demonstração prática|Practical demonstration
+s5.seg.application|Aplicação pedagógica|In the classroom
+s5.seg.duckChallenge|Desafio DigiDuck|DigiDuck challenge
+s5.seg.relay|Passagem do testemunho|Pass it on
+s5.seg.closing|Encerramento|Closing titles
+s5.segd.opening|O DigiDuck apresenta a rubrica e o cronómetro arranca em 5:00.|DigiDuck introduces the series and the timer starts at 5:00.
+s5.segd.guest|Quem é, o que ensina e qual é o tema.|Who they are, what they teach and what the topic is.
+s5.segd.challenge|Um problema real da sala de aula e uma pergunta que provoca.|A real classroom problem and a question that provokes thought.
+s5.segd.demo|A ferramenta ou a prática, em três a cinco passos.|The tool or practice, in three to five steps.
+s5.segd.application|Um exemplo com objetivo, público, atividade e avaliação.|An example with aim, learners, activity and assessment.
+s5.segd.duckChallenge|Uma coisa simples para experimentar durante a semana.|One simple thing to try during the week.
+s5.segd.relay|O convite ao colega que se segue.|The invitation to the next colleague.
+s5.segd.closing|Créditos, hashtag e ligação ao guião de apoio.|Credits, hashtag and link to the supporting guide.
+s5.relayLead|Passa o testemunho.|Pass it on.
+s5.relayText|No fim de cada episódio, o professor desafia um colega para a semana seguinte. O nome só é dito em público quando essa pessoa já aceitou. Se ainda não houver ninguém confirmado, o convite fica aberto a todos.|At the end of each episode, the teacher challenges a colleague for the following week. The name is only announced once that person has agreed. If nobody is confirmed yet, the invitation is open to everyone.
+s5.relayBadge|Quem participa recebe o distintivo DigiDuck EduLab Contributor. É um reconhecimento da comunidade, não uma certificação da Google nem formação acreditada.|Everyone who takes part receives the DigiDuck EduLab Contributor badge. It is recognition from the community, not a Google certification or accredited training.
+s5.join|Conta-nos a tua ideia|Tell us your idea
+s5.j.head|Proposta para «5 minutos a falar de...»|Proposal for ‘5 Minutes Talking About...’
+s5.j.name|O teu nome|Your name
+s5.j.role|O que ensinas e a que níveis|What you teach and at which levels
+s5.j.other|Outra ou nenhuma ferramenta|Another tool or none
+s5.j.topic|Vou falar de...|I will talk about...
+s5.j.idea|A ideia, em três frases|Your idea, in three sentences
+s5.j.ideaHint|Que problema resolve, o que mostras e o que os colegas podem repetir. Não incluas dados de alunos.|Which problem it solves, what you will show and what colleagues can repeat. Do not include learner data.
+s5.j.when|Segunda-feira preferida (opcional)|Preferred Monday (optional)
+s5.j.whenHint|A próxima é {d}.|The next one is {d}.
+s5.j.consent|Os dados são meus e quero que sejam usados para responder a esta proposta. Não estou ainda a autorizar a publicação da minha imagem.|These details are mine and I want them used to reply to this proposal. I am not yet authorising publication of my image.
+s5.j.prepare|Preparar e copiar proposta|Prepare and copy proposal
+s5.j.mail|Abrir no email|Open in email
+s5.j.copied|Proposta copiada|Proposal copied
+s5.j.ready|Proposta pronta e copiada. Envia-a ao coordenador pelo canal do GEG Portugal que costumas usar. Nada foi enviado automaticamente.|Your proposal is ready and copied. Send it to the coordinator through your usual GEG Portugal channel. Nothing has been sent automatically.
+s5.j.readyMail|Proposta pronta e copiada. Abre-a no email para a enviares ao coordenador. Nada foi enviado automaticamente.|Your proposal is ready and copied. Open it in email to send it to the coordinator. Nothing has been sent automatically.
+s5.j.needs|O que é preciso|What you need
+s5.j.n1|Uma ideia que outro professor consiga repetir.|One idea that another teacher can repeat.
+s5.j.n2|Computador ou telemóvel e uma sala silenciosa.|A computer or phone and a quiet room.
+s5.j.n3|Um exemplo sem nomes nem trabalhos de alunos.|An example with no learner names or work.
+s5.j.n4|Autorização escrita de imagem e voz, antes da publicação.|Written permission for image and voice, before publication.
+s5.with|Com|With
+s5.watch|Ver o episódio|Watch the episode
+s5.details|Ver o tema|See the topic
+s5.soon|Em breve|Coming soon
+s5.soonText|O vídeo fica disponível a {d}. O guião de apoio já pode ser consultado.|The video will be available on {d}. The supporting guide is already here.
+s5.notPublic|Este episódio não existe ou ainda não foi publicado.|This episode does not exist or has not been published yet.
+s5.back|Voltar à rubrica|Back to the series
+s5.share|Partilhar|Share
+s5.tried|Já fiz o desafio|I have done the challenge
+s5.guideName|Guião pedagógico|Teaching guide
+s5.kitName|Materiais da semana|Weekly materials
+s5.qrAlt|Código QR para o vídeo do episódio|QR code for the episode video
+s5.reh.title|Prepara e ensaia os teus 5 minutos|Prepare and rehearse your 5 minutes
+s5.reh.intro|Escreve o que vais dizer em cada parte. O tempo previsto aparece logo, e o teleponto faz o resto. O texto fica só neste navegador.|Write what you will say in each part. The expected time appears straight away, and the teleprompter does the rest. Your text stays in this browser only.
+s5.reh.marks|Podes marcar *ênfase* com asteriscos, uma pausa com [pausa 2s] e uma demonstração com [demo 10s: abrir o menu]. As pausas e demonstrações contam para o tempo.|You can mark *emphasis* with asterisks, a pause with [pausa 2s] and a demonstration with [demo 10s: open the menu]. Pauses and demonstrations count towards the time.
+s5.help.guest|Quem és, o que ensinas e qual é o tema. Sem currículo: são 20 segundos.|Who you are, what you teach and the topic. No CV: you have 20 seconds.
+s5.help.challenge|Uma situação que todos reconhecem e uma pergunta.|A situation everyone recognises, and one question.
+s5.help.demo|Onde se abre, o que se escolhe e o que acontece. Três a cinco passos.|Where to open it, what to choose and what happens. Three to five steps.
+s5.help.application|Uma turma, um objetivo, uma atividade e como avalias.|One class, one aim, one activity and how you assess it.
+s5.help.duckChallenge|Algo que se faça em dez minutos, durante a semana.|Something that takes ten minutes, during the week.
+s5.help.relay|Diz o nome de um colega só se ele já aceitou.|Only name a colleague who has already agreed.
+s5.autoOpen|[transição] O DigiDuck apresenta a rubrica. Respira e sorri.|[transição] DigiDuck introduces the series. Breathe and smile.
+s5.autoClose|Grandes ideias começam com pequenas peças.|Great ideas start with small bricks.
+s5.clear|Apagar o meu texto|Delete my text
+s5.open|Abrir teleponto|Open teleprompter
+s5.prompter|Teleponto com cronómetro|Teleprompter with timer
+s5.left|Tempo restante|Time left
+s5.end|Fim|End
+s5.partTime|{a} s de {b} s|{a} s of {b} s
+s5.start|Começar|Start
+s5.pause|Pausa|Pause
+s5.resume|Continuar|Continue
+s5.again|Repetir|Repeat
+s5.next|Parte seguinte|Next part
+s5.mode|Modo de ensaio|Rehearsal mode
+s5.byClock|Pelo relógio|By the clock
+s5.byMe|Ao meu ritmo|At my own pace
+s5.smaller|Diminuir o texto|Make text smaller
+s5.larger|Aumentar o texto|Make text larger
+s5.mirror|Espelhar|Mirror
+s5.noText|Sem texto nesta parte.|No text in this part.
+s5.report|O teu tempo real|Your real time
+s5.reportSum|Total: {a}. O objetivo é 05:00.|Total: {a}. The target is 05:00.
+s5.r.part|Parte|Part
+s5.r.planned|Previsto|Planned
+s5.r.real|Real|Real
+s5.r.diff|Diferença|Difference
+s5.fits|{a} s de {b} s|{a} s of {b} s
+s5.over|{a} s de {b} s: corta {c} s|{a} s of {b} s: cut {c} s
+s5.st.proposto|Proposto|Proposed
+s5.st.convidado|Convidado|Invited
+s5.st.confirmado|Confirmado|Confirmed
+s5.st.preparacao|Em preparação|In preparation
+s5.st.gravado|Gravado|Recorded
+s5.st.edicao|Em edição|In editing
+s5.st.validado|Validado|Approved
+s5.st.agendado|Agendado|Scheduled
+s5.st.publicado|Publicado|Published
+s5.cat.workspace|Google Workspace for Education|Google Workspace for Education
+s5.cat.ia|Inteligência artificial da Google|Google artificial intelligence
+s5.cat.chrome|Extensão do Google Chrome|Google Chrome extension
+s5.cat.produtividade|Produtividade docente|Teacher productivity
+s5.cat.pratica|Prática pedagógica|Teaching practice
+s5.cat.aula|Atividade de sala de aula|Classroom activity
+s5.cat.colaboracao|Aprendizagem colaborativa|Collaborative learning
+s5.cat.avaliacao|Avaliação formativa|Formative assessment
+s5.cat.acessibilidade|Acessibilidade|Accessibility
+s5.cat.etica|Uso ético e responsável|Ethical and responsible use
+s5.cr.relevance|Relevância pedagógica|Pedagogical relevance
+s5.cr.topical|Atualidade|Topicality
+s5.cr.ease|Facilidade de utilização|Ease of use
+s5.cr.classroom|Aplicação na sala de aula|Classroom application
+s5.cr.innovation|Potencial de inovação|Potential for innovation
+s5.cr.access|Acessibilidade|Accessibility
+s5.cr.five|Demonstração em cinco minutos|Five-minute demonstration
+s5.cr.portugal|Disponibilidade em Portugal|Availability in Portugal
+s5.k.id|Identificação do episódio|Episode details
+s5.k.proposals|Três propostas de temas|Three topic proposals
+s5.k.pick|Tema recomendado e justificação|Recommended topic and rationale
+s5.k.sources|Fontes oficiais verificadas|Verified official sources
+s5.k.timed|Guião cronometrado|Timed script
+s5.k.prompter|Texto integral para teleponto|Full teleprompter text
+s5.k.storyboard|Storyboard|Storyboard
+s5.k.production|Plano de gravação e edição|Recording and editing plan
+s5.k.guide|Guião pedagógico complementar|Supporting teaching guide
+s5.k.challenge|Desafio DigiDuck|DigiDuck challenge
+s5.k.relay|Passagem do testemunho|Pass it on
+s5.k.invite|Convite ao próximo participante|Invitation to the next guest
+s5.k.social|Publicações para redes sociais|Social media posts
+s5.k.visuals|Prompts para os recursos visuais|Prompts for visual resources
+s5.k.newsletter|Newsletter|Newsletter
+s5.k.json|Ficha JSON para a aplicação|JSON record for the application
+s5.k.impact|Instrumentos de avaliação|Evaluation tools
+s5.k.check|Verificação antes da publicação|Pre-publication checklist
+s5.k.thanks|Agradecimento e reconhecimento|Thanks and recognition
+s5.ck.sources|Fontes oficiais abertas e confirmadas nesta semana.|Official sources opened and confirmed this week.
+s5.ck.timing|Vídeo final com 300 segundos exatos.|Final video lasts exactly 300 seconds.
+s5.ck.rehearsal|Ensaio cronometrado feito e texto ajustado.|Timed rehearsal done and text adjusted.
+s5.ck.guestOk|Autorização escrita do professor para o nome e, se for o caso, a instituição.|Written permission from the teacher for the name and, where relevant, the institution.
+s5.ck.imageOk|Autorização escrita de imagem e voz guardada pelo coordenador.|Written permission for image and voice kept by the coordinator.
+s5.ck.pupilData|Nenhum nome, imagem ou trabalho de alunos no ecrã.|No learner names, images or work on screen.
+s5.ck.captions|Legendas PT-PT e EN-GB revistas e sincronizadas com a gravação final.|PT-PT and EN-GB captions checked and synchronised with the final recording.
+s5.ck.audio|Voz clara, música baixa e direitos do som confirmados.|Clear voice, low music and sound rights confirmed.
+s5.ck.contrast|Textos no ecrã legíveis num telemóvel.|On-screen text readable on a phone.
+s5.ck.links|Ligações e código QR testados.|Links and QR code tested.
+s5.ck.credits|Créditos, assinatura e hashtag presentes.|Credits, signature and hashtag included.
+s5.ck.claims|Sem sugestão de certificação ou patrocínio da Google.|No suggestion of Google certification or sponsorship.
+s5.ck.next|Próximo convidado confirmado, ou convite aberto.|Next guest confirmed, or open invitation used.
+s5.ck.coordinator|Revisão e aprovação do coordenador.|Reviewed and approved by the coordinator.
+s5.im.views|Visualizações|Views
+s5.im.avg|Tempo médio de visualização|Average view duration
+s5.im.completion|Taxa de conclusão|Completion rate
+s5.im.shares|Partilhas|Shares
+s5.im.comments|Comentários|Comments
+s5.im.downloads|Guiões descarregados|Guides downloaded
+s5.im.teachers|Professores participantes|Teachers taking part
+s5.im.challenges|Desafios realizados|Challenges completed
+s5.im.practices|Experiências pedagógicas partilhadas|Teaching experiences shared
+s5.im.levels|Níveis de ensino representados|Education levels represented
+s5.im.regions|Distritos ou regiões representados|Districts or regions represented
+s5.im.intention|Intenção de utilização pedagógica|Intention to use in teaching
+s5.im.applied|Aplicação efetiva em sala de aula|Actual use in the classroom
+s5.f.number|Episódio|Episode
+s5.f.titlePt|Título (PT)|Title (PT)
+s5.f.state|Estado|Status
+s5.f.date|Publicação (segunda-feira)|Publication (Monday)
+s5.f.record|Gravação até|Record by
+s5.f.cat|Categoria|Category
+s5.f.video|Ligação do vídeo|Video link
+s5.f.videoHint|YouTube, de preferência. Só é obrigatória para publicar.|Preferably YouTube. Only required for publishing.
+s5.f.guest|Professor|Teacher
+s5.f.name|Nome|Name
+s5.f.area|Área ou nível de ensino|Subject or level
+s5.f.areaHint|Como se diz no vídeo: «trabalho em...».|As spoken in the video: ‘I work in...’.
+s5.f.inst|Instituição|Institution
+s5.f.instHint|Com artigo, como se diz: «do Agrupamento X» ou «da Escola Y».|As spoken in Portuguese: ‘do Agrupamento X’ or ‘da Escola Y’.
+s5.f.authName|Autorizou a divulgação do nome.|Has authorised sharing the name.
+s5.f.authInst|Autorizou a divulgação da instituição.|Has authorised sharing the institution.
+s5.f.authImage|Autorizou por escrito a imagem e a voz.|Has authorised image and voice in writing.
+s5.f.next|Próximo convidado|Next guest
+s5.f.nextOk|Já confirmou que aceita.|Has confirmed.
+s5.f.nextHint|Sem confirmação, o episódio termina com um convite aberto e o nome não aparece em lado nenhum público.|Without confirmation, the episode ends with an open invitation and the name does not appear anywhere public.
+s5.x.title|Título|Title
+s5.x.short|Frase curta|Short line
+s5.x.hook|Pergunta de abertura|Opening question
+s5.x.description|Descrição|Description
+s5.x.challenge|Desafio da semana|Challenge of the week
+s5.x.question|Pergunta à comunidade|Question for the community
+s5.declBody|no episódio {n} da temporada {s} da rubrica «5 minutos a falar de...», com o tema «{title}», de {date}. Reconhecimento: {kind}.|in episode {n}, season {s}, of the series ‘5 Minutes Talking About...’, on the topic ‘{title}’, {date}. Recognition: {kind}.
+s5.declNote|Esta declaração reconhece a participação na comunidade DigiDuck EduLab – GEG Portugal. Não constitui certificação oficial da Google, nem acreditação de formação contínua.|This statement recognises participation in the DigiDuck EduLab – GEG Portugal community. It is neither official Google certification nor accredited professional development.
+es.intro|Prepara cada episódio de «5 minutos a falar de...»: guião, imagens, publicações e verificação, em português e inglês.|Prepare each episode of ‘5 Minutes Talking About...’: script, images, posts and checks, in Portuguese and English.
+es.local|O que fizeres aqui fica guardado só neste navegador e ninguém mais o vê. Para mudar a página pública, descarrega o ficheiro episodes.json e coloca-o na pasta data do repositório.|What you do here is saved only in this browser and nobody else can see it. To change the public page, download episodes.json and place it in the repository's data folder.
+es.untitled|Episódio sem título|Untitled episode
+es.new|Novo episódio|New episode
+es.created|Episódio criado|Episode created
+es.import|Importar episódio (JSON)|Import episode (JSON)
+es.imported|Episódio importado|Episode imported
+es.publish|Atualizar a página pública|Update the public page
+es.publishHint|Leva só episódios agendados ou publicados e só dados autorizados.|Includes only scheduled or published episodes, with authorised data only.
+es.publishNone|Fica disponível quando um episódio estiver agendado ou publicado.|Available once an episode is scheduled or published.
+es.revert|Repor a versão original|Restore original version
+es.revertQ|As alterações a este episódio neste navegador serão apagadas. Se o criaste aqui, o episódio desaparece.|Your changes to this episode in this browser will be deleted. If you created it here, the episode will disappear.
+es.areas|Áreas do estúdio|Studio areas
+es.t.record|Ficha|Record
+es.t.script|Guião e ensaio|Script and rehearsal
+es.t.kit|Materiais|Materials
+es.t.images|Imagens e vídeo|Images and video
+es.t.next|Próxima semana|Next week
+es.t.impact|Impacto|Impact
+es.t.check|Verificação|Checklist
+es.blocked|Ainda não pode ser publicado|Not ready to publish yet
+es.fix|Corrige antes de guardar|Fix before saving
+es.ready|Tem tudo o que é obrigatório para publicar.|Everything required for publishing is in place.
+es.b.text|Há textos por preencher em português ou inglês.|Some texts are missing in Portuguese or English.
+es.b.guest|Falta o nome do professor.|The teacher name is missing.
+es.b.authName|Falta a autorização para divulgar o nome.|Permission to share the name is missing.
+es.b.authImage|Falta a autorização escrita de imagem e voz.|Written permission for image and voice is missing.
+es.b.next|O próximo convidado ainda não confirmou. Assinala a confirmação ou retira o nome.|The next guest has not confirmed. Tick the confirmation or remove the name.
+es.b.video|Falta uma ligação de vídeo válida, começada por https.|A valid video link starting with https is missing.
+es.b.future|A data de publicação ainda não chegou. Usa o estado Agendado.|The publication date has not arrived yet. Use the Scheduled status.
+es.b.monday|A data de publicação tem de ser uma segunda-feira.|The publication date must be a Monday.
+es.kitIntro|Os 18 materiais da semana, na língua da aplicação. Muda para EN no topo para veres a versão inglesa. O pacote leva sempre as duas.|The 18 weekly materials, in the application language. Switch to PT at the top to see the Portuguese version. The package always contains both.
+es.zip|Pacote completo (ZIP)|Full package (ZIP)
+es.zipStep|A preparar documentos e imagens...|Preparing documents and images...
+es.zipFail|Não foi possível criar o pacote|The package could not be created
+es.missing|Faltam {n} campos de texto neste episódio. Preenche-os na ficha ou importa o episódio preparado com o prompt semanal.|{n} text fields are missing in this episode. Fill them in, or import the episode prepared with the weekly prompt.
+es.timeOk|As cenas somam exatamente 300 segundos.|The scenes add up to exactly 300 seconds.
+es.timeBad|Os tempos não estão certos:|The timings are not right:
+es.vars|{NOME}, {AREA}, {INSTITUICAO} e {RELAY} são preenchidos a partir da ficha.|{NOME}, {AREA}, {INSTITUICAO} and {RELAY} are filled in from the record.
+es.say|Texto de locução ({l})|Narration ({l})
+es.editJson|Editar tudo (JSON)|Edit everything (JSON)
+es.jsonHint|Para mudar storyboard, passos, fontes ou tempos. Os tempos têm de somar 300 segundos.|To change the storyboard, steps, sources or timings. The timings must add up to 300 seconds.
+es.jsonBad|O ficheiro não pode ser usado. Revê:|This file cannot be used. Check:
+es.imgLang|Língua das imagens|Image language
+es.thumb|Título da miniatura|Thumbnail title
+es.contrib|Tipo de reconhecimento|Type of recognition
+es.photo|Fotografia do professor|Teacher photo
+es.photoHint|Entra no cartão do professor, sem alterações ao rosto. Não é guardada nem enviada.|Used on the teacher card, with no changes to the face. It is not saved or sent.
+es.photoNo|Disponível depois de assinalares a autorização de imagem na ficha.|Available once you tick the image permission in the record.
+es.thanks|Reconhecimento do professor|Teacher recognition
+es.thanksHint|Declaração de participação com o distintivo e o episódio.|Statement of participation with the badge and the episode.
+es.decl|Descarregar declaração|Download statement
+es.declNeeds|Escreve primeiro o nome do professor na ficha.|Enter the teacher name in the record first.
+es.video|Peças de vídeo da rubrica|Series video assets
+es.videoHint|Prontas a colocar no Google Vids ou noutro editor, em 1920 × 1080.|Ready to use in Google Vids or another editor, at 1920 × 1080.
+es.videoLocal|Os ficheiros de vídeo estão na versão Web da aplicação.|The video files are available in the web version of the application.
+es.v.open|Genérico de abertura (10 s)|Opening titles (10 s)
+es.v.close|Encerramento (10 s)|Closing titles (10 s)
+es.v.green|Cronómetro em fundo verde (5 min)|Timer on green screen (5 min)
+es.v.gif|Cronómetro transparente (GIF)|Transparent timer (GIF)
+es.nextTitle|Preparar o episódio {n}, para {d}|Prepare episode {n}, for {d}
+es.n1|Copia o prompt semanal. Já inclui a data, o número, os episódios anteriores e as novidades oficiais.|Copy the weekly prompt. It already includes the date, number, previous episodes and official updates.
+es.n2|Cola-o no Gemini ou noutro assistente com pesquisa na Web.|Paste it into Gemini or another assistant with web search.
+es.n3|Importa aqui a resposta. Os tempos e campos são verificados antes de entrar.|Import the answer here. Timings and fields are checked before it is added.
+es.n4|Abre cada fonte oficial e confirma a informação antes de gravar.|Open each official source and confirm the information before recording.
+es.copyPrompt|Copiar prompt semanal|Copy weekly prompt
+es.seePrompt|Ver o prompt|See the prompt
+es.finder|Curadoria de temas|Topic finder
+es.period|Período|Period
+es.days|Últimos {n} dias|Last {n} days
+es.usedTool|Ferramenta já usada na rubrica|Tool already used in the series
+es.noNews|Sem anúncios relevantes nos últimos {n} dias. Alarga o período ou escolhe uma função existente.|No relevant announcements in the last {n} days. Widen the period or choose an existing feature.
+es.impactNote|Preenche com os números reais do YouTube Studio, do formulário e da comunidade. A aplicação não estima nem inventa resultados.|Fill in the real figures from YouTube Studio, your form and the community. The application does not estimate or invent results.
+es.impactCsv|Exportar todos os episódios (CSV)|Export all episodes (CSV)
+es.survey|Microquestionário|Short survey
+es.checkCount|{a} de {b} pontos verificados.|{a} of {b} points checked.
+es.importHint|Escolhe o ficheiro ou cola a resposta do assistente. O episódio entra sempre como Proposto.|Choose the file or paste the assistant's answer. The episode is always added as Proposed.
+es.paste|Texto JSON|JSON text
+es.exists|Já existe o episódio {c}. Queres substituí-lo?|Episode {c} already exists. Do you want to replace it?
+es.replace|Substituir|Replace
+es.importGo|Verificar e importar|Check and import
+ad.contact|Email para propostas da rubrica #Segunda5min|Email for #Segunda5min proposals
+ad.contactHint|Fica visível a quem usar a página. Deixa vazio para os professores usarem os canais do GEG Portugal.|Visible to anyone using the page. Leave empty so that teachers use GEG Portugal channels.
+s5.restart|Recomeçar|Start again

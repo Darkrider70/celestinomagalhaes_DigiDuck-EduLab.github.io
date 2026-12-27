@@ -3,7 +3,7 @@ import type { Content, Found } from './content';
 import { indexAll, toolName, tools, modules } from './content';
 import { search, norm, tokens } from './search';
 import { buildScenario, scenarioStrategies, type Scenario } from './scenario';
-import { label, taxonomy } from './i18n';
+import { label, taxonomy, translate } from './i18n';
 import type { Lang } from './types';
 export interface Answer { text: string[]; items: Found[]; scenario?: Scenario; sources: { name: string; url: string }[]; questions?: string[]; confident: boolean }
 
@@ -57,6 +57,7 @@ export function localAnswer(raw: string, c: Content, lang: Lang): Answer {
   } else if (top.kind === 'update') text.push(P ? top.x.titlePt ?? top.x.title : top.x.title, top.x[lang] ?? (P ? 'Anúncio recolhido automaticamente, ainda sem guião. Lê a fonte oficial para os detalhes.' : 'Announcement collected automatically, with no guide yet. Read the official source for details.'));
   else if (top.kind === 'tool') text.push(`${top.x[lang][0]}. ${top.x[lang][1]}`, `${P ? 'Para experimentar' : 'To try'}: ${top.x[lang][2]}`);
   else if (top.kind === 'module') text.push(top.x[lang][1], `${P ? 'Tarefa' : 'Task'}: ${top.x[lang][2]}`);
+  else if (top.kind === 'episode') text.push(top.x ? top.x[lang].description : translate(lang, 's5.intro'));
   else if (top.kind === 'challenge') text.push(top.x[lang][1]);
   else if (top.kind === 'prompt') text.push(P ? 'O conteúdo mais próximo é um prompt da biblioteca.' : 'The closest match is a prompt from the library.');
   else text.push(P ? 'O conteúdo mais próximo é um vídeo.' : 'The closest match is a video.');

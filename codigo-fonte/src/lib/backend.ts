@@ -1,11 +1,11 @@
 /** Ligação ao Firebase. Só é carregada na versão alojada e quando existem variáveis VITE_FIREBASE_*. */
-import type { News, EventItem, Challenge, SiteConfig, SyncStatus, Lang } from './types';
+import type { News, EventItem, Challenge, Episode, SiteConfig, SyncStatus, Lang } from './types';
 import { setRemote } from './content';
 const env = import.meta.env;
 const cfg = { apiKey: env.VITE_FIREBASE_API_KEY, authDomain: env.VITE_FIREBASE_AUTH_DOMAIN, projectId: env.VITE_FIREBASE_PROJECT_ID, appId: env.VITE_FIREBASE_APP_ID };
 export const backendConfigured = !__STANDALONE__ && Boolean(cfg.apiKey && cfg.projectId);
 export const aiConfigured = backendConfigured && env.VITE_AI_ENABLED === 'true';
-export type Coll = 'news' | 'events' | 'challenges';
+export type Coll = 'news' | 'events' | 'challenges' | 'episodes';
 
 async function app() { const { initializeApp, getApps } = await import('firebase/app'); return getApps()[0] ?? initializeApp(cfg); }
 async function lite() { const m = await import('firebase/firestore/lite'); return { m, db: m.getFirestore(await app()) }; }
@@ -17,8 +17,8 @@ export async function loadPublic() {
   try {
     const { m, db } = await lite();
     const pub = (c: string) => m.getDocs(m.query(m.collection(db, c), m.where('status', '==', 'published')));
-    const [n, e, c, conf, sync] = await Promise.all([pub('news'), pub('events'), pub('challenges'), m.getDoc(m.doc(db, 'meta/config')), m.getDoc(m.doc(db, 'meta/sync'))]);
-    setRemote({ loaded: true, error: false, news: rows<News>(n), events: rows<EventItem>(e), challenges: rows<Challenge>(c), config: conf.data() as Partial<SiteConfig> | undefined, sync: sync.data() as SyncStatus | undefined });
+    const [n, e, c, ep, conf, sync] = await Promise.all([pub('news'), pub('events'), pub('challenges'), pub('episodes'), m.getDoc(m.doc(db, 'meta/config')), m.getDoc(m.doc(db, 'meta/sync'))]);
+    setRemote({ loaded: true, error: false, news: rows<News>(n), events: rows<EventItem>(e), challenges: rows<Challenge>(c), episodes: rows<Episode>(ep), config: conf.data() as Partial<SiteConfig> | undefined, sync: sync.data() as SyncStatus | undefined });
   } catch (err) { console.warn('Firestore indisponível', err); setRemote({ loaded: true, error: true }); }
 }
 export interface Editor { name: string; email: string; isEditor: boolean }
@@ -32,8 +32,8 @@ async function token() { const { a } = await auth(); return a.currentUser?.getId
 
 export async function loadAll() {
   const { m, db } = await lite();
-  const [n, e, c, conf] = await Promise.all((['news', 'events', 'challenges'] as Coll[]).map((x) => m.getDocs(m.collection(db, x))).concat(m.getDoc(m.doc(db, 'meta/config')) as never));
-  setRemote({ news: rows<News>(n), events: rows<EventItem>(e), challenges: rows<Challenge>(c), config: (conf as unknown as { data(): Partial<SiteConfig> | undefined }).data() });
+  const [n, e, c, ep, conf] = await Promise.all((['news', 'events', 'challenges', 'episodes'] as Coll[]).map((x) => m.getDocs(m.collection(db, x))).concat(m.getDoc(m.doc(db, 'meta/config')) as never));
+  setRemote({ news: rows<News>(n), events: rows<EventItem>(e), challenges: rows<Challenge>(c), episodes: rows<Episode>(ep), config: (conf as unknown as { data(): Partial<SiteConfig> | undefined }).data() });
 }
 export async function saveDoc(c: Coll, x: { id: string }) { const { m, db } = await lite(); await m.setDoc(m.doc(db, c, x.id), JSON.parse(JSON.stringify(x))); }
 export async function saveConfig(x: Partial<SiteConfig>) { const { m, db } = await lite(); await m.setDoc(m.doc(db, 'meta/config'), x, { merge: true }); }

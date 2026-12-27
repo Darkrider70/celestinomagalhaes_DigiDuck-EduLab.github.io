@@ -1,6 +1,6 @@
 {
   "name": "digiduck-edulab",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "DigiDuck EduLab - GEG Portugal. Laboratório digital de inovação educativa. (c) 2026 Celestino Magalhães",
@@ -15,7 +15,8 @@
     "update-news": "npm --prefix functions run build && node scripts/update-news.mjs",
     "test": "node tests/content.test.mjs",
     "test:e2e": "python3 tests/e2e.py",
-    "deploy": "npm run build && firebase deploy"
+    "deploy": "npm run build && firebase deploy",
+    "i18n": "node scripts/i18n.mjs"
   },
   "dependencies": {
     "firebase": "^13.5.1",

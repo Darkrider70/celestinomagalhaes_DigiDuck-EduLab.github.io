@@ -4,7 +4,7 @@
  * 2. data/updates.json, que a rotina semanal do repositório renova com as outras fontes e os guiões automáticos.
  * O código do blogue corre numa moldura isolada (sandbox, sem acesso à página) e só devolve texto, validado campo a campo.
  */
-import { getState, setState } from './store'; import { isHosted } from './util'; import type { News, Update } from './types';
+import { getState, setState } from './store'; import { isHosted } from './util'; import type { Episode, News, Update } from './types';
 import { parseBlogger, isRelevant, isOfficial, guessTool, canonical, withinDays } from '../../functions/src/relevance';
 export const FEED = 'https://workspaceupdates.googleblog.com/feeds/posts/summary?alt=json-in-script&callback=dd&max-results=50';
 const SIX_HOURS = 216e5;
@@ -25,6 +25,8 @@ const cleanNews = (n: any): News[] => (n && typeof n.id === 'string' && isOffici
 /** Junta anúncios pelo endereço. Os dados novos prevalecem, sem perder uma tradução ainda válida. */
 export function mergeItems(...lists: Update[][]) { const m = new Map<string, Update>(); for (const l of lists) for (const i of l) { const p = m.get(i.url); const keep = p && !i.titlePt ? { titlePt: p.titlePt, pt: p.pt, en: p.en } : {}; m.set(i.url, { ...p, ...i, ...keep }); } return [...m.values()].sort((a, b) => b.date.localeCompare(a.date)); }
 
+/** data/episodes.json: episódios da rubrica «5 minutos a falar de...» que o coordenador publica no repositório, sem nova compilação. */
+async function readEpisodes(): Promise<Episode[] | undefined> { if (!isHosted()) return; try { const r = await fetch('./data/episodes.json', { cache: 'no-cache' }); if (!r.ok) return; const j = await r.json(); const { cleanEpisode, isPublic } = await import('./episode'); return (Array.isArray(j) ? j : []).flatMap((x) => { const c = cleanEpisode(x); return c.ep && !c.errors.length && isPublic(c.ep) ? [c.ep] : []; }); } catch { return; } }
 let running: Promise<void> | null = null;
 export function refreshLive(force = false): Promise<void> {
   if (running) return running; const { live } = getState(); if (navigator.onLine === false || (!force && live.ok && Date.now() - Date.parse(live.ok) < SIX_HOURS)) return Promise.resolve();
@@ -34,9 +36,9 @@ export function refreshLive(force = false): Promise<void> {
     const now = new Date().toISOString(); let fresh: Update[] = []; let edits: Record<string, string> = {}; let ok = false; let news: News[] | undefined; let weekly: string | undefined; let sources = getState().live.sources;
     if (file.status === 'fulfilled' && file.value && Array.isArray(file.value.items)) { fresh = file.value.items.flatMap(cleanItem); news = Array.isArray(file.value.news) ? file.value.news.flatMap(cleanNews) : []; weekly = s(file.value.generated, 40); sources = Array.isArray(file.value.sources) ? file.value.sources.filter((q: any) => q && typeof q.id === 'string').map((q: any) => ({ id: q.id, ok: q.ok === true, found: Number(q.found) || 0 })) : sources; }
     if (feed.status === 'fulfilled') { const raw = parseBlogger(feed.value, 'workspace-updates'); if (raw.length) { ok = true; edits = Object.fromEntries(raw.filter((i) => i.updated > i.date).map((i) => [i.url, i.updated])); const good = raw.filter((i) => withinDays(i.date, 60) && isRelevant(i)); fresh = mergeItems(fresh, good.map((i) => ({ url: i.url, title: i.title, date: i.date, updated: i.updated, tool: guessTool(i)!, sourceId: i.sourceId, excerpt: i.text.length > 170 ? i.text.slice(0, 170).replace(/\s+\S*$/, '') + '…' : i.text }))); } }
-    setState((x) => ({ live: { items: mergeItems(x.live.items, fresh).slice(0, 200), news: news ?? x.live.news, edits: { ...x.live.edits, ...edits }, sources, weekly: weekly ?? x.live.weekly, checked: now, ok: ok ? now : x.live.ok, failed: !ok, busy: false } }));
+    setState((x) => ({ live: { episodes: x.live.episodes, items: mergeItems(x.live.items, fresh).slice(0, 200), news: news ?? x.live.news, edits: { ...x.live.edits, ...edits }, sources, weekly: weekly ?? x.live.weekly, checked: now, ok: ok ? now : x.live.ok, failed: !ok, busy: false } }));
   })().catch((e) => { console.warn('Atualização falhou', e); setState((x) => ({ live: { ...x.live, checked: new Date().toISOString(), failed: true, busy: false } })); }).finally(() => { running = null; });
   return running;
 }
 /** Verifica ao abrir, ao voltar ao separador, ao recuperar a ligação e de hora a hora enquanto a página estiver aberta. */
-export function startLive() { void refreshLive(); setInterval(() => void refreshLive(), 36e5); addEventListener('online', () => void refreshLive()); document.addEventListener('visibilitychange', () => { if (!document.hidden) void refreshLive(); }); }
+export function startLive() { void readEpisodes().then((e) => { if (e) setState((x) => ({ live: { ...x.live, episodes: e } })); }); void refreshLive(); setInterval(() => void refreshLive(), 36e5); addEventListener('online', () => void refreshLive()); document.addEventListener('visibilitychange', () => { if (!document.hidden) void refreshLive(); }); }

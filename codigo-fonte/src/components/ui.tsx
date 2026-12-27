@@ -2,15 +2,15 @@ import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import * as I from 'lucide-react';
 import radar from '../assets/duck-radar.webp'; import ai from '../assets/duck-ai.webp'; import lab from '../assets/duck-lab.webp'; import detective from '../assets/duck-detective.webp';
 import academy from '../assets/duck-academy.webp'; import explorer from '../assets/duck-explorer.webp'; import champion from '../assets/duck-champion.webp'; import safe from '../assets/duck-safe.webp';
-import duck from '../assets/duck.webp'; import icon from '../assets/icon.png'; import geg from '../assets/geg.png';
+import presenter from '../assets/duck-presenter.webp'; import duck from '../assets/duck.webp'; import icon from '../assets/icon.png'; import geg from '../assets/geg.png';
 import { useT } from '../lib/i18n'; import { useStore, toggleFav } from '../lib/store'; import { copyText, safeUrl } from '../lib/util';
 
-const ducks = { radar, ai, lab, detective, academy, explorer, champion, safe, base: duck };
+const ducks = { presenter, radar, ai, lab, detective, academy, explorer, champion, safe, base: duck };
 export type DuckKind = keyof typeof ducks; export const duckIcon = icon; export const gegLogo = geg;
 export function Duck({ kind = 'base', className = '', decorative = false }: { kind?: DuckKind; className?: string; decorative?: boolean }) { const t = useT(); return <img src={ducks[kind]} alt={decorative ? '' : t(`alt.duck.${kind}`)} className={className} draggable={false} />; }
 export function Geg({ className = '' }: { className?: string }) { const t = useT(); return <img src={geg} alt={t('alt.geg')} className={`bg-white rounded-lg p-1 object-contain ${className}`} />; }
 
-const map: Record<string, I.LucideIcon> = { School: I.School, Sparkles: I.Sparkles, NotebookPen: I.NotebookPen, FlaskConical: I.FlaskConical, Building2: I.Building2, Clapperboard: I.Clapperboard, FileText: I.FileText, Presentation: I.Presentation, Table2: I.Table2, ListChecks: I.ListChecks, Video: I.Video, FolderOpen: I.FolderOpen, PanelsTopLeft: I.PanelsTopLeft, CalendarDays: I.CalendarDays, Palette: I.Palette, Globe: I.Globe, Compass: I.Compass, MonitorCog: I.MonitorCog, Laptop: I.Laptop, Workflow: I.Workflow, Search: I.Search, Accessibility: I.Accessibility, ShieldCheck: I.ShieldCheck, Users: I.Users, Boxes: I.Boxes, ToyBrick: I.ToyBrick, GraduationCap: I.GraduationCap, Flag: I.Flag, HeartHandshake: I.HeartHandshake, WandSparkles: I.WandSparkles, Hexagon: I.Hexagon };
+const map: Record<string, I.LucideIcon> = { School: I.School, Sparkles: I.Sparkles, NotebookPen: I.NotebookPen, FlaskConical: I.FlaskConical, Building2: I.Building2, Clapperboard: I.Clapperboard, Timer: I.Timer, FileText: I.FileText, Presentation: I.Presentation, Table2: I.Table2, ListChecks: I.ListChecks, Video: I.Video, FolderOpen: I.FolderOpen, PanelsTopLeft: I.PanelsTopLeft, CalendarDays: I.CalendarDays, Palette: I.Palette, Globe: I.Globe, Compass: I.Compass, MonitorCog: I.MonitorCog, Laptop: I.Laptop, Workflow: I.Workflow, Search: I.Search, Accessibility: I.Accessibility, ShieldCheck: I.ShieldCheck, Users: I.Users, Boxes: I.Boxes, ToyBrick: I.ToyBrick, GraduationCap: I.GraduationCap, Flag: I.Flag, HeartHandshake: I.HeartHandshake, WandSparkles: I.WandSparkles, Hexagon: I.Hexagon };
 export function Icon({ name, size = 22, className = '' }: { name: string; size?: number; className?: string }) { const C = map[name] ?? I.ToyBrick; return <C size={size} aria-hidden className={`shrink-0 ${className}`} />; }
 export const groupColor: Record<string, string> = { ensino: '#34A853', ia: '#2563EB', criacao: '#EA4335', dados: '#FBBC04', comunicacao: '#4285F4', explorar: '#34A853', dispositivos: '#FBBC04', cidadania: '#EA4335' };
 

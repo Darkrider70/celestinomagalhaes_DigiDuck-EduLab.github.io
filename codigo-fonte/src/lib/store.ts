@@ -2,10 +2,10 @@ import { useSyncExternalStore } from 'react';
 import type { AppState, Activity, RadarFilters, LiveState } from './types';
 
 export const emptyFilters: RadarFilters = { q: '', period: 'all', month: '', tool: '', level: '', area: '', strategy: '', difficulty: '', time: '', licence: '', availability: '', digcomp: '' };
-const emptyLive: LiveState = { items: [], news: [], edits: {}, sources: [], failed: false, busy: false };
+const emptyLive: LiveState = { items: [], news: [], episodes: [], edits: {}, sources: [], failed: false, busy: false };
 export const initialState: AppState = {
   lang: 'pt', theme: 'system', motion: 'system', text: 'normal', metrics: false, name: '',
-  favs: [], activities: [], reflections: [], myPrompts: [], radar: emptyFilters, live: emptyLive, admin: { news: {}, events: {}, challenges: {} },
+  favs: [], activities: [], reflections: [], myPrompts: [], radar: emptyFilters, live: emptyLive, admin: { news: {}, events: {}, challenges: {}, episodes: {}, checks: {}, impact: {} }, myScript: {},
 };
 
 const DB = 'digiduck-edulab', KV = 'kv', KEY = 'state-v1';
