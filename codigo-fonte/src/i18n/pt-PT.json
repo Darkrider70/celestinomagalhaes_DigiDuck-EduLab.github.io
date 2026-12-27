@@ -751,7 +751,7 @@
  "s5.j.idea": "A ideia, em três frases",
  "s5.j.ideaHint": "Que problema resolve, o que mostras e o que os colegas podem repetir. Não incluas dados de alunos.",
  "s5.j.when": "Segunda-feira preferida (opcional)",
- "s5.j.whenHint": "A próxima é {d}.",
+ "s5.j.whenHint": "A primeira livre é {d}.",
  "s5.j.consent": "Os dados são meus e quero que sejam usados para responder a esta proposta. Não estou ainda a autorizar a publicação da minha imagem.",
  "s5.j.prepare": "Preparar e copiar proposta",
  "s5.j.mail": "Abrir no email",
@@ -996,5 +996,9 @@
  "es.importGo": "Verificar e importar",
  "ad.contact": "Email para propostas da rubrica #Segunda5min",
  "ad.contactHint": "Fica visível a quem usar a página. Deixa vazio para os professores usarem os canais do GEG Portugal.",
- "s5.restart": "Recomeçar"
+ "s5.restart": "Recomeçar",
+ "s5.premiereShort": "Estreia: {d}.",
+ "s5.premiere": "A rubrica estreia a {d}, com {n}. O tema é anunciado em breve.",
+ "s5.premiereBanner": "Uma rubrica semanal feita por professores, para professores. Estreia a {d}, com {n}.",
+ "s5.f.areaEn": "Área ou nível, em inglês"
 }

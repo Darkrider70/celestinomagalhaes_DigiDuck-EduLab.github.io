@@ -66,4 +66,4 @@ A declaração reconhece participação. Não é certificação da Google nem fo
 2. No GitHub, abre a pasta `data`, escolhe Add file > Upload files, larga o ficheiro e confirma.
 3. Passados um ou dois minutos, o episódio aparece na página.
 
-O ficheiro leva só episódios agendados ou publicados e só dados autorizados. O que fazes no Estúdio fica no teu navegador até dares estes passos. O episódio 1 incluído é uma proposta e não aparece na página pública da rubrica, mas qualquer pessoa que abra o Estúdio pode vê-lo.
+O ficheiro leva só episódios agendados ou publicados e só dados autorizados. O que fazes no Estúdio fica no teu navegador até dares estes passos. O episódio 1 está confirmado: a página pública anuncia a data e o professor, mas não o tema. Ainda assim, qualquer pessoa que abra o Estúdio pode ver a ficha.

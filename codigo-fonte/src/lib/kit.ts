@@ -1,6 +1,6 @@
 /** Os 18 materiais semanais da rubrica, calculados a partir de um episódio. A mesma fonte serve o ecrã, o Word, o PDF, o HTML e o texto. */
 import type { Episode, Lang, SiteConfig, Impact, EpState } from './types';
-import { SEGMENTS, CRITERIA, FIXED_TAGS, CONTRIB, TOTAL, code, estimate, fill, mmss, promptText, publicName, nextMonday, missing, relayText, publicCopy } from './episode';
+import { SEGMENTS, CRITERIA, FIXED_TAGS, CONTRIB, TOTAL, code, estimate, fill, mmss, promptText, publicName, nextMonday, missing, relayText, publicCopy, guestArea } from './episode';
 import { label, fmtDate, translate } from './i18n'; import { mark, publicUrl, safeUrl, todayISO } from './util'; import { addDays } from './clock';
 export type Block = { k: 'h'; t: string } | { k: 'p'; t: string } | { k: 'l'; items: string[]; num?: boolean } | { k: 't'; head: string[]; rows: string[][]; wide?: boolean } | { k: 'c'; t: string; name?: string } | { k: 'u'; name: string; url: string };
 export interface KitPart { n: number; id: string; title: string; blocks: Block[] }
@@ -18,7 +18,7 @@ const link = (e: Episode, l: Lang) => e.videoUrl || (l === 'pt' ? '[LIGAÇÃO DO
 export function episodeGuide(e: Episode, l: Lang, conf: SiteConfig, tool: Tool, pub = false): { title: string; blocks: Block[] }[] {
   const g = e[l], P = l === 'pt'; const T = (a: string, b: string) => (P ? a : b); const name = pub ? (e.guest.authName ? e.guest.name : '') : e.guest.name; const inst = e.guest.authInstitution ? e.guest.institution.replace(/^(do|da|de|dos|das) /i, '') : '';
   return [
-    { title: T('Título do episódio', 'Episode title'), blocks: [p(`${code(e)}. ${g.title}`)] }, { title: T('Professor participante', 'Guest teacher'), blocks: [p([name || T('[A CONFIRMAR]', '[TO BE CONFIRMED]'), e.guest.area, inst].filter(Boolean).join(', '))] },
+    { title: T('Título do episódio', 'Episode title'), blocks: [p(`${code(e)}. ${g.title}`)] }, { title: T('Professor participante', 'Guest teacher'), blocks: [p([name || T('[A CONFIRMAR]', '[TO BE CONFIRMED]'), guestArea(e, l), inst].filter(Boolean).join(', '))] },
     { title: T('Ferramenta explorada', 'Tool explored'), blocks: [u(tool(e.tool), e.toolUrl)] }, { title: T('Objetivos pedagógicos', 'Learning aims'), blocks: [li(g.objectives)] }, { title: T('Destinatários', 'Who it is for'), blocks: [p(g.audience)] }, { title: T('Recursos necessários', 'What you need'), blocks: [li(g.resources)] },
     { title: T('Licenciamento e requisitos', 'Licences and requirements'), blocks: [li([g.facts.licence, g.facts.tech, g.facts.age, g.facts.limits].filter(Boolean))] }, { title: T('Guia passo a passo', 'Step-by-step guide'), blocks: [li(g.steps, true), p(`${T('Resultado esperado', 'Expected result')}: ${g.result}`)] },
     { title: T('Exemplo de aplicação', 'Classroom example'), blocks: [p(g.example), p(g.value)] }, { title: T('Prompt pronto a utilizar', 'Ready-to-use prompt'), blocks: g.prompt ? [c(g.prompt)] : [p(T('Este episódio não precisa de prompt.', 'This episode does not need a prompt.'))] },

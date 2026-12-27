@@ -37,7 +37,7 @@ export interface EpText { title: string; topic: string; short: string; hook: str
 export interface Proposal { tool: string; url: string; scores: number[]; pick?: boolean; pt: string[]; en: string[] }
 export interface Episode {
   id: string; season: number; number: number; date: string; recordBy: string; state: EpState; tool: string; toolUrl: string; category: string; minutes: number; videoUrl: string; verified: string;
-  levels: string[]; areas: string[]; digcomp: string[]; guest: { name: string; institution: string; area: string; authName: boolean; authInstitution: boolean; authImage: boolean }; next: { name: string; confirmed: boolean };
+  levels: string[]; areas: string[]; digcomp: string[]; guest: { name: string; institution: string; area: string; areaEn?: string; authName: boolean; authInstitution: boolean; authImage: boolean }; next: { name: string; confirmed: boolean };
   tags: string[]; sources: { name: string; url: string }[]; proposals: Proposal[]; scenes: Scene[]; pt: EpText; en: EpText;
 }
 export type Impact = Record<string, string>;

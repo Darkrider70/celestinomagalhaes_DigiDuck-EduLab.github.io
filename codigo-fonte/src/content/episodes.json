@@ -5,7 +5,7 @@
   "number": 1,
   "date": "2027-01-11",
   "recordBy": "2027-01-07",
-  "state": "proposto",
+  "state": "confirmado",
   "tool": "docs",
   "toolUrl": "https://docs.google.com/document",
   "category": "avaliacao",
@@ -28,12 +28,13 @@
    "3.4"
   ],
   "guest": {
-   "name": "",
+   "name": "Celestino Magalhães",
    "institution": "",
-   "area": "",
-   "authName": false,
+   "area": "Tecnologia Educativa",
+   "authName": true,
    "authInstitution": false,
-   "authImage": false
+   "authImage": false,
+   "areaEn": "Educational Technology"
   },
   "next": {
    "name": "",

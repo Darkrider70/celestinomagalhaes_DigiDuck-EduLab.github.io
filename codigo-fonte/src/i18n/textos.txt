@@ -750,7 +750,7 @@ s5.j.topic|Vou falar de...|I will talk about...
 s5.j.idea|A ideia, em três frases|Your idea, in three sentences
 s5.j.ideaHint|Que problema resolve, o que mostras e o que os colegas podem repetir. Não incluas dados de alunos.|Which problem it solves, what you will show and what colleagues can repeat. Do not include learner data.
 s5.j.when|Segunda-feira preferida (opcional)|Preferred Monday (optional)
-s5.j.whenHint|A próxima é {d}.|The next one is {d}.
+s5.j.whenHint|A primeira livre é {d}.|The first one available is {d}.
 s5.j.consent|Os dados são meus e quero que sejam usados para responder a esta proposta. Não estou ainda a autorizar a publicação da minha imagem.|These details are mine and I want them used to reply to this proposal. I am not yet authorising publication of my image.
 s5.j.prepare|Preparar e copiar proposta|Prepare and copy proposal
 s5.j.mail|Abrir no email|Open in email
@@ -996,3 +996,7 @@ es.importGo|Verificar e importar|Check and import
 ad.contact|Email para propostas da rubrica #Segunda5min|Email for #Segunda5min proposals
 ad.contactHint|Fica visível a quem usar a página. Deixa vazio para os professores usarem os canais do GEG Portugal.|Visible to anyone using the page. Leave empty so that teachers use GEG Portugal channels.
 s5.restart|Recomeçar|Start again
+s5.premiereShort|Estreia: {d}.|First episode: {d}.
+s5.premiere|A rubrica estreia a {d}, com {n}. O tema é anunciado em breve.|The series starts on {d}, with {n}. The topic will be announced soon.
+s5.premiereBanner|Uma rubrica semanal feita por professores, para professores. Estreia a {d}, com {n}.|A weekly series made by teachers, for teachers. It starts on {d}, with {n}.
+s5.f.areaEn|Área ou nível, em inglês|Subject or level, in English

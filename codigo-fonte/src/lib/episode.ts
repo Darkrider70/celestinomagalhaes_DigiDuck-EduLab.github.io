@@ -19,6 +19,9 @@ export const code = (e: Episode) => `T${e.season} E${String(e.number).padStart(2
 const PH = { pt: { NOME: '[NOME DO PROFESSOR]', AREA: '[ÁREA OU NÍVEL DE ENSINO]' }, en: { NOME: '[TEACHER NAME]', AREA: '[SUBJECT OR LEVEL]' } };
 /** Nome que pode aparecer em materiais públicos. Sem autorização, fica um campo por preencher. */
 export const publicName = (e: Episode, l: Lang) => (e.guest.name && e.guest.authName ? e.guest.name : PH[l].NOME);
+export const guestArea = (e: Episode, l: Lang) => ((l === 'en' && e.guest.areaEn?.trim()) || e.guest.area.trim());
+/** Próxima estreia que já pode ser anunciada: professor confirmado, com autorização para dizer o nome. O tema só aparece quando o episódio for agendado. */
+export const announced = (all: Episode[], today: string) => all.filter((e) => !isPublic(e) && STATES.indexOf(e.state) >= 2 && e.guest.authName && e.guest.name.trim() && e.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0];
 export const relayText = (e: Episode, l: Lang) => {
   const n = e.next.confirmed ? e.next.name.trim() : '';
   if (l === 'pt') return n ? `Chegou o momento de passar o testemunho. [pausa 1s] ${n}, tens cinco minutos para nos mostrar uma nova forma de transformar a aprendizagem. *Aceitas o desafio?* [pausa 1s]` : 'Chegou o momento de passar o testemunho. A próxima pessoa podes ser tu: uma ideia, cinco minutos, e muitos colegas a aprender contigo. *Aceitas o desafio?* [pausa 1s]';
@@ -26,7 +29,7 @@ export const relayText = (e: Episode, l: Lang) => {
 };
 export function fill(s: string, e: Episode, l: Lang) {
   const inst = e.guest.institution.trim(); const i = inst && e.guest.authInstitution ? (l === 'pt' ? `, ${inst}` : `, from ${inst.replace(/^(do|da|de|dos|das) /i, '')}`) : '';
-  return s.replaceAll('{RELAY}', relayText(e, l)).replaceAll('{NOME}', e.guest.name.trim() || PH[l].NOME).replaceAll('{INSTITUICAO}', i).replaceAll('{AREA}', e.guest.area.trim() || PH[l].AREA).replaceAll('{N}', String(e.number));
+  return s.replaceAll('{RELAY}', relayText(e, l)).replaceAll('{NOME}', e.guest.name.trim() || PH[l].NOME).replaceAll('{INSTITUICAO}', i).replaceAll('{AREA}', guestArea(e, l) || PH[l].AREA).replaceAll('{N}', String(e.number));
 }
 /** Tempo previsto: palavras a um ritmo calmo, mais as pausas e demonstrações marcadas no texto. */
 export function estimate(s: string, l: Lang) {
@@ -80,7 +83,7 @@ export function cleanEpisode(x: unknown): { ep?: Episode; errors: string[]; todo
   const scene = (t: Any): SceneText => Object.fromEntries(SCN.map((k) => [k, str(t?.[k], 1500)])) as unknown as SceneText; const segs = new Set(SEGMENTS.map((s) => s.key));
   const scenes: Scene[] = Array.isArray(o.scenes) ? o.scenes.filter((s: Any) => s && segs.has(s.seg) && Number.isFinite(s.from) && Number.isFinite(s.to)).slice(0, 40).map((s: Any) => ({ seg: s.seg, from: s.from, to: s.to, who: s.who === 'duck' ? 'duck' : 'teacher', pt: scene(s.pt), en: scene(s.en) })) : b.scenes; errors.push(...timing(scenes));
   const ep: Episode = { ...b, recordBy: day(o.recordBy) || b.recordBy, state: STATES.includes(o.state) ? o.state : 'proposto', tool: str(o.tool, 40) || b.tool, toolUrl: https(o.toolUrl) || b.toolUrl, category: CATEGORIES.includes(o.category) ? o.category : b.category, videoUrl: https(o.videoUrl), verified: day(o.verified) || b.verified, levels: arr(o.levels), areas: arr(o.areas), digcomp: arr(o.digcomp, 5).filter((c) => /^[1-6]\.[1-5]$/.test(c)),
-    guest: { name: str(o.guest?.name, 120), institution: str(o.guest?.institution, 160), area: str(o.guest?.area, 160), authName: o.guest?.authName === true, authInstitution: o.guest?.authInstitution === true, authImage: o.guest?.authImage === true }, next: { name: str(o.next?.name, 120), confirmed: o.next?.confirmed === true }, tags: arr(o.tags, 8).map((t) => `#${t.replace(/[^\p{L}\p{N}]/gu, '')}`).filter((t) => t.length > 1),
+    guest: { name: str(o.guest?.name, 120), institution: str(o.guest?.institution, 160), area: str(o.guest?.area, 160), areaEn: str(o.guest?.areaEn, 160), authName: o.guest?.authName === true, authInstitution: o.guest?.authInstitution === true, authImage: o.guest?.authImage === true }, next: { name: str(o.next?.name, 120), confirmed: o.next?.confirmed === true }, tags: arr(o.tags, 8).map((t) => `#${t.replace(/[^\p{L}\p{N}]/gu, '')}`).filter((t) => t.length > 1),
     sources: Array.isArray(o.sources) ? o.sources.filter((s: Any) => https(s?.url)).slice(0, 10).map((s: Any) => ({ name: str(s.name, 160) || s.url, url: s.url })) : [], proposals: Array.isArray(o.proposals) ? o.proposals.slice(0, 3).map((p: Any) => ({ tool: str(p?.tool, 40), url: https(p?.url), scores: CRITERIA.map((_, i) => Math.min(5, Math.max(0, Number(p?.scores?.[i]) || 0))), pick: p?.pick === true, pt: arr(p?.pt, 2), en: arr(p?.en, 2) })).filter((p: Any) => p.pt.length === 2 && p.en.length === 2) : [], scenes, pt: text(o.pt), en: text(o.en) };
   return { ep, errors, todo: missing(ep) };
 }
